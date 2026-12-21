@@ -1,0 +1,66 @@
+protocol_version: final_v4_1_repair_1
+frozen_before_evaluation: true
+methods:
+  - random
+  - search_only
+  - llm_only
+  - scenic_dsl
+  - chatscene
+  - proposed_g2v_v4_1
+excluded_methods:
+  - fgbm
+master_seeds: [9501, 9502, 9503, 9504, 9505]
+target_valid_completed_per_method_per_seed: 3
+attempt_ceiling_per_method_per_seed: 12
+planned_valid_completed_total: 90
+execution_order: sequential_by_seed
+first_seed_checkpoint: 9501
+prior_interrupted_seed_9501_evidence:
+  baseline_experiment_id: final_six_method_seed_9501
+  g2v_v4_1_experiment_id: g2v_v4_1_final_seed_9501
+  reuse_or_merge: false
+fresh_experiment_ids:
+  baseline_prefix: final_v41_repair_seed_
+  g2v_v4_1_prefix: g2v_v4_1_repair_seed_
+shared_environment:
+  carla_version: 0.9.15
+  town: Town10HD_Opt
+  fixed_delta_seconds: 0.05
+  ego_blueprint: vehicle.tesla.model3
+  npc_blueprint: vehicle.audi.tt
+  weather: clear
+  traffic_density_label: low
+  background_traffic_spawned: false
+  ego_lane: 1
+  npc_lane: 2
+  simulation_duration_seconds: 15
+  ego_speed_kmh: [20, 60]
+  npc_speed_kmh: [15, 60]
+  initial_distance_m: [5, 40]
+  cut_in_time_seconds: [2, 8]
+safety:
+  feasibility: gap_at_cut_in_m > 2.0
+  critical_ttc_seconds: 1.0
+  near_critical_ttc_seconds: 2.0
+  minimum_center_distance_m: 8.0
+  ttc_lateral_corridor_m: 2.5
+  verifier: shared_src.verification.safety_verifier.verify_samples
+  missing_measurements: null_no_imputation
+g2v_v4_1:
+  prompt_version: g2v_v4_1_prompt_v2
+  candidate_limit: 3
+  retries_per_candidate: 1
+  generation_deadline_seconds: 360
+  weights:
+    C: 0.35
+    D: 0.10
+    R: 0.10
+    N: 0.20
+    F: 0.15
+    G: 0.10
+  neutral_region_score: 0.5
+configuration_snapshots:
+  baseline: configurations/baseline_review_config.yaml
+  g2v_v4_1: configurations/g2v_v4_1_config.yaml
+completion_policy: stop_each_method_after_3_valid_completed_or_12_attempts
+classification_metrics: unavailable_no_shared_ground_truth_task

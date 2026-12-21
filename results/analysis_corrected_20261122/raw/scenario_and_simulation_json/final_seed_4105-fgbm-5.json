@@ -1,0 +1,2779 @@
+{
+  "scenario": {
+    "scenario_id": "4d2ebc8d-a634-4903-bc36-340bc20325e6",
+    "scenario_type": "cut_in",
+    "ego_speed_kmh": 30.0,
+    "npc_speed_kmh": 45.0,
+    "initial_distance_m": 34.199999999999996,
+    "ego_lane": 1,
+    "npc_lane": 2,
+    "cut_in_time_s": 6.0,
+    "traffic_density": "low",
+    "weather": "clear",
+    "simulation_duration_s": 15.0
+  },
+  "verification": {
+    "valid": true,
+    "simulation_completed": true,
+    "collision": false,
+    "min_ttc_s": null,
+    "min_distance_m": 4.011832765507008,
+    "max_lane_deviation_m": 0.4243312662692915,
+    "collision_timestamp_s": null,
+    "min_ttc_timestamp_s": null,
+    "risk_level": "NON_CRITICAL",
+    "primary_issue": "none",
+    "max_closing_speed_mps": 20.010120867741687,
+    "estimated_reaction_distance_m": null
+  },
+  "observed_speed_summary": {
+    "mean_ego_speed_actual_kmh": 27.418855597110245,
+    "mean_npc_speed_actual_kmh": 16.122346243460253
+  },
+  "feedback_used": {
+    "previous_scenario": {
+      "scenario_id": "f705095d-f3dc-40d0-a112-3d024eacae9c",
+      "scenario_type": "cut_in",
+      "ego_speed_kmh": 30.0,
+      "npc_speed_kmh": 45.0,
+      "initial_distance_m": 33.15,
+      "ego_lane": 1,
+      "npc_lane": 2,
+      "cut_in_time_s": 6.0,
+      "traffic_density": "low",
+      "weather": "clear",
+      "simulation_duration_s": 15.0
+    },
+    "verification": {
+      "valid": true,
+      "simulation_completed": true,
+      "collision": false,
+      "min_ttc_s": null,
+      "min_distance_m": 4.02461825262159,
+      "max_lane_deviation_m": 0.4243312662692915,
+      "collision_timestamp_s": null,
+      "min_ttc_timestamp_s": null,
+      "risk_level": "NON_CRITICAL",
+      "primary_issue": "none",
+      "max_closing_speed_mps": 19.905397102924024,
+      "estimated_reaction_distance_m": null
+    },
+    "diagnosis": {
+      "safety_class": "NEAR_CRITICAL",
+      "primary_issue": "small_distance",
+      "recommended_mutation_dimension": "initial_distance_m",
+      "mutation_direction": "increase",
+      "reasoning": "CARLA measurements: collision=False; minimum TTC=unavailable s; minimum distance=4.02461825262159 m; maximum closing speed=19.905397102924024 m/s; estimated reaction distance=unavailable m. Minimum distance is at or below the 8.0 m proximity threshold; increase initial distance to probe its boundary.",
+      "mutation_guidance": {
+        "dimension": "initial_distance_m",
+        "direction": "increase",
+        "step_fraction": 0.03,
+        "reasoning": "CARLA measurements: collision=False; minimum TTC=unavailable s; minimum distance=4.02461825262159 m; maximum closing speed=19.905397102924024 m/s; estimated reaction distance=unavailable m. Minimum distance is at or below the 8.0 m proximity threshold; increase initial distance to probe its boundary."
+      }
+    }
+  },
+  "simulation_samples": [
+    {
+      "timestamp_s": 0.05000000074505806,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 0.0,
+      "npc_speed_kmh_actual": 0.0
+    },
+    {
+      "timestamp_s": 0.10000000149011612,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 0.0,
+      "npc_speed_kmh_actual": 0.0
+    },
+    {
+      "timestamp_s": 0.15000000223517418,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 0.0,
+      "npc_speed_kmh_actual": 0.0
+    },
+    {
+      "timestamp_s": 0.20000000298023224,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 0.0,
+      "npc_speed_kmh_actual": 0.0
+    },
+    {
+      "timestamp_s": 0.2500000037252903,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 0.0,
+      "npc_speed_kmh_actual": 0.0
+    },
+    {
+      "timestamp_s": 0.30000000447034836,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 5.840546113088266e-05,
+      "npc_speed_kmh_actual": 3.092249820035758e-17
+    },
+    {
+      "timestamp_s": 0.3500000052154064,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 1.1751392295120598e-05,
+      "npc_speed_kmh_actual": 2.1326339675372663e-07
+    },
+    {
+      "timestamp_s": 0.4000000059604645,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 2.68591014200955e-06,
+      "npc_speed_kmh_actual": 1.6419763168248095e-07
+    },
+    {
+      "timestamp_s": 0.45000000670552254,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 5.0472895047314e-07,
+      "npc_speed_kmh_actual": 6.56241853095167e-08
+    },
+    {
+      "timestamp_s": 0.5000000074505806,
+      "distance_m": 34.43310971431051,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 1.2458369367536867e-08,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 7.008626619859674e-07,
+      "npc_speed_kmh_actual": 1.8485622690915222e-08
+    },
+    {
+      "timestamp_s": 0.5500000081956387,
+      "distance_m": 34.41189063511646,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.7532927539282509,
+      "lane_deviation_m": 0.0,
+      "ego_speed_kmh_actual": 2.7118539123958683,
+      "npc_speed_kmh_actual": 7.297164388817728e-07
+    },
+    {
+      "timestamp_s": 0.6000000089406967,
+      "distance_m": 34.35044724579435,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 1.5098822499911506,
+      "lane_deviation_m": 3.053600036295734e-05,
+      "ego_speed_kmh_actual": 5.435576097283967,
+      "npc_speed_kmh_actual": 8.071191344498778e-07
+    },
+    {
+      "timestamp_s": 0.6500000096857548,
+      "distance_m": 34.25373025721275,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 2.382845913361902,
+      "lane_deviation_m": 9.157114569902092e-05,
+      "ego_speed_kmh_actual": 7.490410608052253,
+      "npc_speed_kmh_actual": 1.087834692407943
+    },
+    {
+      "timestamp_s": 0.7000000104308128,
+      "distance_m": 34.10008885908569,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 3.5188518287789536,
+      "lane_deviation_m": 0.0001526062910350845,
+      "ego_speed_kmh_actual": 9.185709608283771,
+      "npc_speed_kmh_actual": 3.48215699380558
+    },
+    {
+      "timestamp_s": 0.7500000111758709,
+      "distance_m": 33.90250844369598,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 4.126723624714394,
+      "lane_deviation_m": 0.00018312386370311629,
+      "ego_speed_kmh_actual": 10.632470308412257,
+      "npc_speed_kmh_actual": 4.223740109096758
+    },
+    {
+      "timestamp_s": 0.800000011920929,
+      "distance_m": 33.67627938987011,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 4.739801006587452,
+      "lane_deviation_m": 6.105357303098913e-05,
+      "ego_speed_kmh_actual": 11.96028831838108,
+      "npc_speed_kmh_actual": 5.103002150359439
+    },
+    {
+      "timestamp_s": 0.850000012665987,
+      "distance_m": 33.43353749255544,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 4.990432751164928,
+      "lane_deviation_m": 3.049914497310624e-05,
+      "ego_speed_kmh_actual": 13.203560624202456,
+      "npc_speed_kmh_actual": 4.762006114578431
+    },
+    {
+      "timestamp_s": 0.9000000134110451,
+      "distance_m": 33.17095538923207,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 5.595641576626277,
+      "lane_deviation_m": 0.00012207029067212716,
+      "ego_speed_kmh_actual": 14.370979933701353,
+      "npc_speed_kmh_actual": 5.773329778587477
+    },
+    {
+      "timestamp_s": 0.9500000141561031,
+      "distance_m": 32.88387134874656,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 5.964566829588384,
+      "lane_deviation_m": 0.0001830870083132652,
+      "ego_speed_kmh_actual": 15.492297784269727,
+      "npc_speed_kmh_actual": 5.980143141374127
+    },
+    {
+      "timestamp_s": 1.0000000149011612,
+      "distance_m": 32.57153375697422,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 6.513977466316905,
+      "lane_deviation_m": 0.00021360458098129698,
+      "ego_speed_kmh_actual": 16.58508732266926,
+      "npc_speed_kmh_actual": 6.865231696201555
+    },
+    {
+      "timestamp_s": 1.0500000156462193,
+      "distance_m": 32.23652898575067,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 6.86005742812861,
+      "lane_deviation_m": 0.00027463972631736056,
+      "ego_speed_kmh_actual": 17.658374380082172,
+      "npc_speed_kmh_actual": 7.0378326852353705
+    },
+    {
+      "timestamp_s": 1.1000000163912773,
+      "distance_m": 31.874414802215412,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 7.579854798676654,
+      "lane_deviation_m": 0.00030515729898539234,
+      "ego_speed_kmh_actual": 18.707405658622747,
+      "npc_speed_kmh_actual": 8.580072031615286
+    },
+    {
+      "timestamp_s": 1.1500000171363354,
+      "distance_m": 31.489536743138338,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 7.87300691814183,
+      "lane_deviation_m": 0.0003661924443214559,
+      "ego_speed_kmh_actual": 19.442344658043314,
+      "npc_speed_kmh_actual": 8.900484053976802
+    },
+    {
+      "timestamp_s": 1.2000000178813934,
+      "distance_m": 31.08939438521616,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.257901341371175,
+      "lane_deviation_m": 0.0003967100169894877,
+      "ego_speed_kmh_actual": 19.502517054908054,
+      "npc_speed_kmh_actual": 10.225927874476431
+    },
+    {
+      "timestamp_s": 1.2500000186264515,
+      "distance_m": 30.667101760225485,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.714144262692894,
+      "lane_deviation_m": 0.00045776359002047684,
+      "ego_speed_kmh_actual": 19.975699858870936,
+      "npc_speed_kmh_actual": 11.395220054654938
+    },
+    {
+      "timestamp_s": 1.3000000193715096,
+      "distance_m": 30.219762380214785,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 9.252009863058904,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 20.429720124143152,
+      "npc_speed_kmh_actual": 12.877515855664004
+    },
+    {
+      "timestamp_s": 1.3500000201165676,
+      "distance_m": 29.74817355471909,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 9.672304387055922,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 21.14543987580333,
+      "npc_speed_kmh_actual": 13.674856129223476
+    },
+    {
+      "timestamp_s": 1.4000000208616257,
+      "distance_m": 29.25355264025546,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 10.21517790075697,
+      "lane_deviation_m": 0.0005187803076616149,
+      "ego_speed_kmh_actual": 21.7557064117358,
+      "npc_speed_kmh_actual": 15.018937809774782
+    },
+    {
+      "timestamp_s": 1.4500000216066837,
+      "distance_m": 28.734567522616956,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 10.682305251901658,
+      "lane_deviation_m": 0.0005187803076616149,
+      "ego_speed_kmh_actual": 22.54728679953939,
+      "npc_speed_kmh_actual": 15.909012966717338
+    },
+    {
+      "timestamp_s": 1.5000000223517418,
+      "distance_m": 28.187246942603398,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 11.334100021405808,
+      "lane_deviation_m": 0.0005493163080245722,
+      "ego_speed_kmh_actual": 23.179793788983606,
+      "npc_speed_kmh_actual": 17.622966459790156
+    },
+    {
+      "timestamp_s": 1.5500000230967999,
+      "distance_m": 27.61979552134175,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 11.474111895280872,
+      "lane_deviation_m": 0.0005187803076616149,
+      "ego_speed_kmh_actual": 23.94609537192939,
+      "npc_speed_kmh_actual": 17.36070925501924
+    },
+    {
+      "timestamp_s": 1.600000023841858,
+      "distance_m": 27.04262038050178,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 11.801883412776515,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 24.531304511285523,
+      "npc_speed_kmh_actual": 17.955478040776946
+    },
+    {
+      "timestamp_s": 1.650000024586916,
+      "distance_m": 26.44907024885807,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 12.351158493490864,
+      "lane_deviation_m": 0.0005187803076616149,
+      "ego_speed_kmh_actual": 25.226356369914594,
+      "npc_speed_kmh_actual": 19.237816155917322
+    },
+    {
+      "timestamp_s": 1.700000025331974,
+      "distance_m": 25.809208175349035,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 13.325964671248135,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 25.736422475635948,
+      "npc_speed_kmh_actual": 22.237051694362208
+    },
+    {
+      "timestamp_s": 1.750000026077032,
+      "distance_m": 25.12897329271097,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 14.027791646796597,
+      "lane_deviation_m": 0.00045776359002047684,
+      "ego_speed_kmh_actual": 26.345587012923687,
+      "npc_speed_kmh_actual": 24.15446374020791
+    },
+    {
+      "timestamp_s": 1.8000000268220901,
+      "distance_m": 24.419653435943065,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 14.604373207682755,
+      "lane_deviation_m": 0.0004272275896575195,
+      "ego_speed_kmh_actual": 26.77436115606388,
+      "npc_speed_kmh_actual": 25.801382731690705
+    },
+    {
+      "timestamp_s": 1.8500000275671482,
+      "distance_m": 23.68666326630572,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 15.038734438025449,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 27.298252906825898,
+      "npc_speed_kmh_actual": 26.84119131072552
+    },
+    {
+      "timestamp_s": 1.9000000283122063,
+      "distance_m": 22.931496721381023,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 15.521767585951368,
+      "lane_deviation_m": 0.00036621087201638147,
+      "ego_speed_kmh_actual": 27.649611282344505,
+      "npc_speed_kmh_actual": 28.228752181077176
+    },
+    {
+      "timestamp_s": 1.9500000290572643,
+      "distance_m": 22.156640429618747,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 15.897779668089516,
+      "lane_deviation_m": 0.0003051757266803179,
+      "ego_speed_kmh_actual": 28.095493247932524,
+      "npc_speed_kmh_actual": 29.136513716246824
+    },
+    {
+      "timestamp_s": 2.0000000298023224,
+      "distance_m": 21.362481517147074,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 16.328650082953775,
+      "lane_deviation_m": 0.00030515729898539234,
+      "ego_speed_kmh_actual": 28.37739228096402,
+      "npc_speed_kmh_actual": 30.405748237707275
+    },
+    {
+      "timestamp_s": 2.0500000305473804,
+      "distance_m": 20.55092598241555,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 16.675828719407388,
+      "lane_deviation_m": 0.00024412215364932877,
+      "ego_speed_kmh_actual": 28.75488955956996,
+      "npc_speed_kmh_actual": 31.27809406706915
+    },
+    {
+      "timestamp_s": 2.1000000312924385,
+      "distance_m": 19.72206000664745,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 17.0728879118202,
+      "lane_deviation_m": 0.00018310543600819074,
+      "ego_speed_kmh_actual": 28.97652341665535,
+      "npc_speed_kmh_actual": 32.485873357449826
+    },
+    {
+      "timestamp_s": 2.1500000320374966,
+      "distance_m": 18.877417955087736,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 17.398864423800056,
+      "lane_deviation_m": 0.0001525694356452334,
+      "ego_speed_kmh_actual": 29.295607808159403,
+      "npc_speed_kmh_actual": 33.34030439967637
+    },
+    {
+      "timestamp_s": 2.2000000327825546,
+      "distance_m": 18.017678463173166,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 17.75338721380855,
+      "lane_deviation_m": 9.153429030916982e-05,
+      "ego_speed_kmh_actual": 29.466071149420884,
+      "npc_speed_kmh_actual": 34.44612306748657
+    },
+    {
+      "timestamp_s": 2.2500000335276127,
+      "distance_m": 17.14488350882684,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 18.041702976484604,
+      "lane_deviation_m": 6.103514533606358e-05,
+      "ego_speed_kmh_actual": 29.736108473205693,
+      "npc_speed_kmh_actual": 35.21402239744865
+    },
+    {
+      "timestamp_s": 2.3000000342726707,
+      "distance_m": 16.260231888904695,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 18.341928221630017,
+      "lane_deviation_m": 3.051757266803179e-05,
+      "ego_speed_kmh_actual": 29.863762961427263,
+      "npc_speed_kmh_actual": 36.16717872061539
+    },
+    {
+      "timestamp_s": 2.350000035017729,
+      "distance_m": 15.365852218067644,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 18.585226719738667,
+      "lane_deviation_m": 9.157114569902092e-05,
+      "ego_speed_kmh_actual": 30.093140620136335,
+      "npc_speed_kmh_actual": 36.81367559975259
+    },
+    {
+      "timestamp_s": 2.400000035762787,
+      "distance_m": 14.463684001156892,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 18.81969610274224,
+      "lane_deviation_m": 0.0001220887183670527,
+      "ego_speed_kmh_actual": 30.140608665583827,
+      "npc_speed_kmh_actual": 37.61029730794938
+    },
+    {
+      "timestamp_s": 2.450000036507845,
+      "distance_m": 13.557793494789125,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 18.955826378101513,
+      "lane_deviation_m": 0.00018312386370311629,
+      "ego_speed_kmh_actual": 30.104999451691253,
+      "npc_speed_kmh_actual": 38.13597551217782
+    },
+    {
+      "timestamp_s": 2.500000037252903,
+      "distance_m": 12.652520256873814,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.049804234526782,
+      "lane_deviation_m": 0.00024414058134425431,
+      "ego_speed_kmh_actual": 29.78560307172868,
+      "npc_speed_kmh_actual": 38.7936922030504
+    },
+    {
+      "timestamp_s": 2.550000037997961,
+      "distance_m": 11.751619386752433,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.08954950491938,
+      "lane_deviation_m": 0.00033571172704327523,
+      "ego_speed_kmh_actual": 29.509836138577295,
+      "npc_speed_kmh_actual": 39.21254215670779
+    },
+    {
+      "timestamp_s": 2.600000038743019,
+      "distance_m": 10.857634695356733,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.1422208863111,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.158394018846124,
+      "npc_speed_kmh_actual": 39.753601318765526
+    },
+    {
+      "timestamp_s": 2.650000039488077,
+      "distance_m": 9.972411703922738,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.203478249391242,
+      "lane_deviation_m": 0.0004272644450473706,
+      "ego_speed_kmh_actual": 29.050319763401276,
+      "npc_speed_kmh_actual": 40.082202156214564
+    },
+    {
+      "timestamp_s": 2.7000000402331352,
+      "distance_m": 9.098789030371522,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.28707075849018,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 28.906024840807714,
+      "npc_speed_kmh_actual": 40.52743012299124
+    },
+    {
+      "timestamp_s": 2.7500000409781933,
+      "distance_m": 8.241320570442419,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.37194415313154,
+      "lane_deviation_m": 0.0005493163080245722,
+      "ego_speed_kmh_actual": 28.95802825580617,
+      "npc_speed_kmh_actual": 40.78097092028223
+    },
+    {
+      "timestamp_s": 2.8000000417232513,
+      "distance_m": 7.4069913834345025,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.468478034022414,
+      "lane_deviation_m": 0.000579833880692604,
+      "ego_speed_kmh_actual": 28.938277161036474,
+      "npc_speed_kmh_actual": 41.14824401480924
+    },
+    {
+      "timestamp_s": 2.8500000424683094,
+      "distance_m": 6.606431913538482,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.56161297125182,
+      "lane_deviation_m": 0.0006103514533606358,
+      "ego_speed_kmh_actual": 29.081621584024305,
+      "npc_speed_kmh_actual": 41.34018541952643
+    },
+    {
+      "timestamp_s": 2.9000000432133675,
+      "distance_m": 5.855998268274879,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.659309279444436,
+      "lane_deviation_m": 0.00045776359002047684,
+      "ego_speed_kmh_actual": 29.128598643862695,
+      "npc_speed_kmh_actual": 41.64491512756742
+    },
+    {
+      "timestamp_s": 2.9500000439584255,
+      "distance_m": 5.180128988521555,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.75107270310283,
+      "lane_deviation_m": 0.00030519415437524344,
+      "ego_speed_kmh_actual": 29.31666042910634,
+      "npc_speed_kmh_actual": 41.78720166434158
+    },
+    {
+      "timestamp_s": 3.0000000447034836,
+      "distance_m": 4.614738399162977,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.842907590651173,
+      "lane_deviation_m": 0.0003051757266803179,
+      "ego_speed_kmh_actual": 29.39270604453935,
+      "npc_speed_kmh_actual": 42.04176161202949
+    },
+    {
+      "timestamp_s": 3.0500000454485416,
+      "distance_m": 4.20803115654112,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 19.92772156790229,
+      "lane_deviation_m": 0.000366229299711307,
+      "ego_speed_kmh_actual": 29.595798432621105,
+      "npc_speed_kmh_actual": 42.143999540878795
+    },
+    {
+      "timestamp_s": 3.1000000461935997,
+      "distance_m": 4.011832765507008,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 20.010120867741687,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.67802081091918,
+      "npc_speed_kmh_actual": 42.35841469110505
+    },
+    {
+      "timestamp_s": 3.1500000469386578,
+      "distance_m": 4.059841127931392,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00045776359002047684,
+      "ego_speed_kmh_actual": 29.87882008260769,
+      "npc_speed_kmh_actual": 42.428548663607366
+    },
+    {
+      "timestamp_s": 3.200000047683716,
+      "distance_m": 4.346863784311074,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0004272644450473706,
+      "ego_speed_kmh_actual": 29.954447382633745,
+      "npc_speed_kmh_actual": 42.610932288578695
+    },
+    {
+      "timestamp_s": 3.250000048428774,
+      "distance_m": 4.832546686657196,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00030519415437524344,
+      "ego_speed_kmh_actual": 30.143855249756207,
+      "npc_speed_kmh_actual": 42.655365152046016
+    },
+    {
+      "timestamp_s": 3.300000049173832,
+      "distance_m": 5.465530809130807,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00021364143637114807,
+      "ego_speed_kmh_actual": 30.161299231327682,
+      "npc_speed_kmh_actual": 42.812181230471715
+    },
+    {
+      "timestamp_s": 3.35000004991889,
+      "distance_m": 6.200643337283394,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00024415900903917986,
+      "ego_speed_kmh_actual": 30.105320102115005,
+      "npc_speed_kmh_actual": 42.83607647251003
+    },
+    {
+      "timestamp_s": 3.400000050663948,
+      "distance_m": 7.004008085108367,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00033571172704327523,
+      "ego_speed_kmh_actual": 29.77196724774791,
+      "npc_speed_kmh_actual": 42.97249570832379
+    },
+    {
+      "timestamp_s": 3.450000051409006,
+      "distance_m": 7.85255138405501,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.48696818856819,
+      "npc_speed_kmh_actual": 42.979979970419684
+    },
+    {
+      "timestamp_s": 3.500000052154064,
+      "distance_m": 8.731753305580089,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0004272644450473706,
+      "ego_speed_kmh_actual": 29.12872470428634,
+      "npc_speed_kmh_actual": 43.100146203834385
+    },
+    {
+      "timestamp_s": 3.5500000528991222,
+      "distance_m": 9.633450258690385,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0004882995903834342,
+      "ego_speed_kmh_actual": 29.016235140205083,
+      "npc_speed_kmh_actual": 43.09455025514655
+    },
+    {
+      "timestamp_s": 3.6000000536441803,
+      "distance_m": 10.552367936932567,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0005187987353565404,
+      "ego_speed_kmh_actual": 28.869018508781817,
+      "npc_speed_kmh_actual": 43.20177009880996
+    },
+    {
+      "timestamp_s": 3.6500000543892384,
+      "distance_m": 11.485164876174268,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0005798523083875295,
+      "ego_speed_kmh_actual": 28.9196073321004,
+      "npc_speed_kmh_actual": 43.18574724766384
+    },
+    {
+      "timestamp_s": 3.7000000551342964,
+      "distance_m": 12.429360006038335,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0006408690260286676,
+      "ego_speed_kmh_actual": 28.89940643819771,
+      "npc_speed_kmh_actual": 43.28266722030897
+    },
+    {
+      "timestamp_s": 3.7500000558793545,
+      "distance_m": 13.38343288778553,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0004882995903834342,
+      "ego_speed_kmh_actual": 29.04326930526616,
+      "npc_speed_kmh_actual": 43.25833590669911
+    },
+    {
+      "timestamp_s": 3.8000000566244125,
+      "distance_m": 14.345991433494465,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003356932993483497,
+      "ego_speed_kmh_actual": 29.09127947128671,
+      "npc_speed_kmh_actual": 43.34705036532168
+    },
+    {
+      "timestamp_s": 3.8500000573694706,
+      "distance_m": 15.315991519887946,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003051757266803179,
+      "ego_speed_kmh_actual": 29.28096154850703,
+      "npc_speed_kmh_actual": 43.31611339663107
+    },
+    {
+      "timestamp_s": 3.9000000581145287,
+      "distance_m": 16.292666890247965,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00036621087201638147,
+      "ego_speed_kmh_actual": 29.358806263892326,
+      "npc_speed_kmh_actual": 43.398294665531964
+    },
+    {
+      "timestamp_s": 3.9500000588595867,
+      "distance_m": 17.275414602937982,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.56401368257871,
+      "npc_speed_kmh_actual": 43.36208459640843
+    },
+    {
+      "timestamp_s": 4.000000059604645,
+      "distance_m": 18.263583382075044,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00042724601735244505,
+      "ego_speed_kmh_actual": 29.648320059113228,
+      "npc_speed_kmh_actual": 43.43907135514797
+    },
+    {
+      "timestamp_s": 4.050000060349703,
+      "distance_m": 19.256640627501373,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00045776359002047684,
+      "ego_speed_kmh_actual": 29.851344086577132,
+      "npc_speed_kmh_actual": 43.39866909835609
+    },
+    {
+      "timestamp_s": 4.100000061094761,
+      "distance_m": 20.254161013547787,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00036621087201638147,
+      "ego_speed_kmh_actual": 29.929062175853804,
+      "npc_speed_kmh_actual": 43.47151524466845
+    },
+    {
+      "timestamp_s": 4.150000061839819,
+      "distance_m": 21.255767761165536,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00021362300867622253,
+      "ego_speed_kmh_actual": 30.12058812095663,
+      "npc_speed_kmh_actual": 43.42777243654798
+    },
+    {
+      "timestamp_s": 4.200000062584877,
+      "distance_m": 22.260759210234884,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0002746581540122861,
+      "ego_speed_kmh_actual": 30.140297978974587,
+      "npc_speed_kmh_actual": 43.49734326646171
+    },
+    {
+      "timestamp_s": 4.250000063329935,
+      "distance_m": 23.26690804168573,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00033571172704327523,
+      "ego_speed_kmh_actual": 30.08626913210781,
+      "npc_speed_kmh_actual": 43.45094993269217
+    },
+    {
+      "timestamp_s": 4.300000064074993,
+      "distance_m": 24.2716053648848,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.754420190950714,
+      "npc_speed_kmh_actual": 43.51788775839873
+    },
+    {
+      "timestamp_s": 4.350000064820051,
+      "distance_m": 25.27311415975837,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00042724601735244505,
+      "ego_speed_kmh_actual": 29.470458012833767,
+      "npc_speed_kmh_actual": 43.46936611082188
+    },
+    {
+      "timestamp_s": 4.400000065565109,
+      "distance_m": 26.27135810370782,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 29.112945829713958,
+      "npc_speed_kmh_actual": 43.53421641223872
+    },
+    {
+      "timestamp_s": 4.450000066310167,
+      "distance_m": 27.267551097565477,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0005187987353565404,
+      "ego_speed_kmh_actual": 29.001259729128225,
+      "npc_speed_kmh_actual": 43.48401915730334
+    },
+    {
+      "timestamp_s": 4.500000067055225,
+      "distance_m": 28.262966719044858,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0005798523083875295,
+      "ego_speed_kmh_actual": 28.85486705686364,
+      "npc_speed_kmh_actual": 43.54722136581221
+    },
+    {
+      "timestamp_s": 4.550000067800283,
+      "distance_m": 29.258728872223088,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.000518817163051466,
+      "ego_speed_kmh_actual": 28.90635888815825,
+      "npc_speed_kmh_actual": 43.49569200273493
+    },
+    {
+      "timestamp_s": 4.6000000685453415,
+      "distance_m": 30.25556831159529,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 28.887043498787342,
+      "npc_speed_kmh_actual": 43.557579265091604
+    },
+    {
+      "timestamp_s": 4.6500000692903996,
+      "distance_m": 31.253890616415166,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00042724601735244505,
+      "ego_speed_kmh_actual": 29.031846510790444,
+      "npc_speed_kmh_actual": 43.50498545455113
+    },
+    {
+      "timestamp_s": 4.700000070035458,
+      "distance_m": 32.25419566016957,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00045776359002047684,
+      "ego_speed_kmh_actual": 29.080742470773117,
+      "npc_speed_kmh_actual": 43.56582238815758
+    },
+    {
+      "timestamp_s": 4.750000070780516,
+      "distance_m": 33.25673254976009,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0005187987353565404,
+      "ego_speed_kmh_actual": 29.271317555704044,
+      "npc_speed_kmh_actual": 43.51239146542375
+    },
+    {
+      "timestamp_s": 4.800000071525574,
+      "distance_m": 34.26167495343586,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.349983244559557,
+      "npc_speed_kmh_actual": 43.57239763106094
+    },
+    {
+      "timestamp_s": 4.850000072270632,
+      "distance_m": 35.26902167414975,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003051757266803179,
+      "ego_speed_kmh_actual": 29.55600080494613,
+      "npc_speed_kmh_actual": 43.518296883200776
+    },
+    {
+      "timestamp_s": 4.90000007301569,
+      "distance_m": 36.27878507251845,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00036621087201638147,
+      "ego_speed_kmh_actual": 29.64103135829371,
+      "npc_speed_kmh_actual": 43.57762646994883
+    },
+    {
+      "timestamp_s": 4.950000073760748,
+      "distance_m": 37.29096479898932,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003967468723793388,
+      "ego_speed_kmh_actual": 29.8447521911838,
+      "npc_speed_kmh_actual": 43.522972963005955
+    },
+    {
+      "timestamp_s": 5.000000074505806,
+      "distance_m": 38.305376641682535,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00042724601735244505,
+      "ego_speed_kmh_actual": 29.923098483168577,
+      "npc_speed_kmh_actual": 43.5817738198012
+    },
+    {
+      "timestamp_s": 5.050000075250864,
+      "distance_m": 39.322006855496284,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00036621087201638147,
+      "ego_speed_kmh_actual": 30.11521514601187,
+      "npc_speed_kmh_actual": 43.52669788100485
+    },
+    {
+      "timestamp_s": 5.100000075995922,
+      "distance_m": 40.340496798320736,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00021362300867622253,
+      "ego_speed_kmh_actual": 30.13551574083246,
+      "npc_speed_kmh_actual": 43.58507979170329
+    },
+    {
+      "timestamp_s": 5.15000007674098,
+      "distance_m": 41.358737809369465,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003051757266803179,
+      "ego_speed_kmh_actual": 30.08198454204386,
+      "npc_speed_kmh_actual": 43.52966397561479
+    },
+    {
+      "timestamp_s": 5.200000077486038,
+      "distance_m": 42.374274905413515,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003356932993483497,
+      "ego_speed_kmh_actual": 29.75052347271817,
+      "npc_speed_kmh_actual": 43.58771287373938
+    },
+    {
+      "timestamp_s": 5.250000078231096,
+      "distance_m": 43.385558515205815,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.46681866992046,
+      "npc_speed_kmh_actual": 43.532015415766125
+    },
+    {
+      "timestamp_s": 5.300000078976154,
+      "distance_m": 44.39253270013773,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00045776359002047684,
+      "ego_speed_kmh_actual": 29.10948839053824,
+      "npc_speed_kmh_actual": 43.58979301250288
+    },
+    {
+      "timestamp_s": 5.350000079721212,
+      "distance_m": 45.39665230500997,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 28.997994500888844,
+      "npc_speed_kmh_actual": 43.5338864695095
+    },
+    {
+      "timestamp_s": 5.4000000804662704,
+      "distance_m": 46.39944239504672,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0005493163080245722,
+      "ego_speed_kmh_actual": 28.85179063164341,
+      "npc_speed_kmh_actual": 43.59145189068624
+    },
+    {
+      "timestamp_s": 5.4500000812113285,
+      "distance_m": 47.40185020652142,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0005798523083875295,
+      "ego_speed_kmh_actual": 28.90349529369771,
+      "npc_speed_kmh_actual": 43.53537378966813
+    },
+    {
+      "timestamp_s": 5.500000081956387,
+      "distance_m": 48.40471168507988,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0006408690260286676,
+      "ego_speed_kmh_actual": 28.884379262643755,
+      "npc_speed_kmh_actual": 43.592770591992114
+    },
+    {
+      "timestamp_s": 5.550000082701445,
+      "distance_m": 49.408729863166684,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0005187987353565404,
+      "ego_speed_kmh_actual": 29.02938880112528,
+      "npc_speed_kmh_actual": 43.536561772319104
+    },
+    {
+      "timestamp_s": 5.600000083446503,
+      "distance_m": 50.414286587703856,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.0784769874132,
+      "npc_speed_kmh_actual": 43.5938212154635
+    },
+    {
+      "timestamp_s": 5.650000084191561,
+      "distance_m": 51.42161521854875,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00024414058134425431,
+      "ego_speed_kmh_actual": 29.2692474488333,
+      "npc_speed_kmh_actual": 43.537495642278614
+    },
+    {
+      "timestamp_s": 5.700000084936619,
+      "distance_m": 52.430966323382435,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0002746581540122861,
+      "ego_speed_kmh_actual": 29.348087647158327,
+      "npc_speed_kmh_actual": 43.5946553615406
+    },
+    {
+      "timestamp_s": 5.750000085681677,
+      "distance_m": 53.44240693606324,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003051757266803179,
+      "ego_speed_kmh_actual": 29.554280248811942,
+      "npc_speed_kmh_actual": 43.53824386635089
+    },
+    {
+      "timestamp_s": 5.800000086426735,
+      "distance_m": 54.45596642781465,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003356932993483497,
+      "ego_speed_kmh_actual": 29.63946545554098,
+      "npc_speed_kmh_actual": 43.595317762673005
+    },
+    {
+      "timestamp_s": 5.850000087171793,
+      "distance_m": 55.471604489407355,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.843337424510338,
+      "npc_speed_kmh_actual": 43.53884104294034
+    },
+    {
+      "timestamp_s": 5.900000087916851,
+      "distance_m": 56.48931846381285,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 29.921817771973807,
+      "npc_speed_kmh_actual": 43.59584964788691
+    },
+    {
+      "timestamp_s": 5.950000088661909,
+      "distance_m": 57.50901881853863,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00048828116268850863,
+      "ego_speed_kmh_actual": 30.11406843352315,
+      "npc_speed_kmh_actual": 43.539317968890494
+    },
+    {
+      "timestamp_s": 6.000000089406967,
+      "distance_m": 58.53034444348024,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00033571172704327523,
+      "ego_speed_kmh_actual": 30.134496296846887,
+      "npc_speed_kmh_actual": 43.59627156541411
+    },
+    {
+      "timestamp_s": 6.050000090152025,
+      "distance_m": 59.550383220442555,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00024415900903917986,
+      "ego_speed_kmh_actual": 30.081068180915537,
+      "npc_speed_kmh_actual": 43.485375782053055
+    },
+    {
+      "timestamp_s": 6.100000090897083,
+      "distance_m": 60.562830995205964,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0003051757266803179,
+      "ego_speed_kmh_actual": 29.749689264499764,
+      "npc_speed_kmh_actual": 43.21248891357876
+    },
+    {
+      "timestamp_s": 6.150000091642141,
+      "distance_m": 61.56150598274358,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.000366229299711307,
+      "ego_speed_kmh_actual": 29.466042743242042,
+      "npc_speed_kmh_actual": 42.74421081316182
+    },
+    {
+      "timestamp_s": 6.200000092387199,
+      "distance_m": 62.54018991092877,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00039672844468441326,
+      "ego_speed_kmh_actual": 29.108752844125213,
+      "npc_speed_kmh_actual": 42.01715793073054
+    },
+    {
+      "timestamp_s": 6.2500000931322575,
+      "distance_m": 63.49480810800679,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0007324401717276885,
+      "ego_speed_kmh_actual": 28.99715179085721,
+      "npc_speed_kmh_actual": 41.12417783967974
+    },
+    {
+      "timestamp_s": 6.3000000938773155,
+      "distance_m": 64.4203093619063,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0019226255057809283,
+      "ego_speed_kmh_actual": 28.85005256010243,
+      "npc_speed_kmh_actual": 40.03160383948092
+    },
+    {
+      "timestamp_s": 6.350000094622374,
+      "distance_m": 65.31263557083773,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.005126952208229341,
+      "ego_speed_kmh_actual": 28.897801906738415,
+      "npc_speed_kmh_actual": 38.80427566724488
+    },
+    {
+      "timestamp_s": 6.400000095367432,
+      "distance_m": 66.16725111150565,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.011230356175666145,
+      "ego_speed_kmh_actual": 28.872514235841695,
+      "npc_speed_kmh_actual": 37.43499517025508
+    },
+    {
+      "timestamp_s": 6.45000009611249,
+      "distance_m": 66.98134226779892,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.021667292317353315,
+      "ego_speed_kmh_actual": 29.003559181638092,
+      "npc_speed_kmh_actual": 36.072467765933176
+    },
+    {
+      "timestamp_s": 6.500000096857548,
+      "distance_m": 67.75268568597161,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.03738371324752521,
+      "ego_speed_kmh_actual": 29.037923777098563,
+      "npc_speed_kmh_actual": 34.82080187080487
+    },
+    {
+      "timestamp_s": 6.550000097602606,
+      "distance_m": 68.48005541753506,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.05966133859054423,
+      "ego_speed_kmh_actual": 29.202356631641518,
+      "npc_speed_kmh_actual": 33.69394095249096
+    },
+    {
+      "timestamp_s": 6.600000098347664,
+      "distance_m": 69.16158903973536,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.08941567709875642,
+      "ego_speed_kmh_actual": 29.258147881235804,
+      "npc_speed_kmh_actual": 32.699977322009936
+    },
+    {
+      "timestamp_s": 6.650000099092722,
+      "distance_m": 69.79649122896879,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.12742096727205876,
+      "ego_speed_kmh_actual": 29.42721519607894,
+      "npc_speed_kmh_actual": 31.842453972988178
+    },
+    {
+      "timestamp_s": 6.70000009983778,
+      "distance_m": 70.38346768772628,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.16457220819802387,
+      "ego_speed_kmh_actual": 29.48354039826805,
+      "npc_speed_kmh_actual": 31.12053510494934
+    },
+    {
+      "timestamp_s": 6.750000100582838,
+      "distance_m": 70.9220588153715,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.1980561801017302,
+      "ego_speed_kmh_actual": 29.642935855757035,
+      "npc_speed_kmh_actual": 30.525852362563345
+    },
+    {
+      "timestamp_s": 6.800000101327896,
+      "distance_m": 71.41162801092226,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.22547984791981435,
+      "ego_speed_kmh_actual": 29.68993770188998,
+      "npc_speed_kmh_actual": 30.04156415751628
+    },
+    {
+      "timestamp_s": 6.850000102072954,
+      "distance_m": 71.85240264360134,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.2509834491847869,
+      "ego_speed_kmh_actual": 29.851849000841625,
+      "npc_speed_kmh_actual": 29.650188307323628
+    },
+    {
+      "timestamp_s": 6.900000102818012,
+      "distance_m": 72.24439948048435,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.27300187825994726,
+      "ego_speed_kmh_actual": 29.892229096750427,
+      "npc_speed_kmh_actual": 29.337642490497384
+    },
+    {
+      "timestamp_s": 6.95000010356307,
+      "distance_m": 72.59408246256773,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.29033007740508765,
+      "ego_speed_kmh_actual": 30.02506148195732,
+      "npc_speed_kmh_actual": 28.76907959992643
+    },
+    {
+      "timestamp_s": 7.000000104308128,
+      "distance_m": 72.88424366665272,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.30646058724414615,
+      "ego_speed_kmh_actual": 30.0168368717645,
+      "npc_speed_kmh_actual": 29.263357530687788
+    },
+    {
+      "timestamp_s": 7.050000105053186,
+      "distance_m": 73.14489277206793,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.31910540940225474,
+      "ego_speed_kmh_actual": 29.904140618743433,
+      "npc_speed_kmh_actual": 30.035821050407854
+    },
+    {
+      "timestamp_s": 7.1000001057982445,
+      "distance_m": 73.36485586550998,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.32911420847449335,
+      "ego_speed_kmh_actual": 29.56055298500255,
+      "npc_speed_kmh_actual": 30.198394586341887
+    },
+    {
+      "timestamp_s": 7.1500001065433025,
+      "distance_m": 73.54194125149012,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.33829507414884574,
+      "ego_speed_kmh_actual": 29.35117619811783,
+      "npc_speed_kmh_actual": 30.002012313390143
+    },
+    {
+      "timestamp_s": 7.200000107288361,
+      "distance_m": 73.67769181269864,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.34452172097826406,
+      "ego_speed_kmh_actual": 29.121170461821045,
+      "npc_speed_kmh_actual": 29.729766779739563
+    },
+    {
+      "timestamp_s": 7.250000108033419,
+      "distance_m": 73.78817946318911,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.35075862421945203,
+      "ego_speed_kmh_actual": 29.080945012613622,
+      "npc_speed_kmh_actual": 29.034677717964314
+    },
+    {
+      "timestamp_s": 7.300000108778477,
+      "distance_m": 73.86860166996543,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3565938010378886,
+      "ego_speed_kmh_actual": 28.992264730269923,
+      "npc_speed_kmh_actual": 28.245094507354832
+    },
+    {
+      "timestamp_s": 7.350000109523535,
+      "distance_m": 73.92469698820709,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.36073997288622195,
+      "ego_speed_kmh_actual": 29.04114263184905,
+      "npc_speed_kmh_actual": 27.680829481633864
+    },
+    {
+      "timestamp_s": 7.400000110268593,
+      "distance_m": 73.95522413333819,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3654760172503302,
+      "ego_speed_kmh_actual": 29.037380297667326,
+      "npc_speed_kmh_actual": 27.41723470210104
+    },
+    {
+      "timestamp_s": 7.450000111013651,
+      "distance_m": 73.97351200775414,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 3.667135845479116,
+      "lane_deviation_m": 0.20384734222170664,
+      "ego_speed_kmh_actual": 29.148451871771115,
+      "npc_speed_kmh_actual": 26.756633428287625
+    },
+    {
+      "timestamp_s": 7.500000111758709,
+      "distance_m": 73.97585126684977,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 3.562599142657282,
+      "lane_deviation_m": 0.16975177071981307,
+      "ego_speed_kmh_actual": 29.05076296475607,
+      "npc_speed_kmh_actual": 26.328970507943964
+    },
+    {
+      "timestamp_s": 7.550000112503767,
+      "distance_m": 74.08902588926803,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.281585693359375,
+      "ego_speed_kmh_actual": 28.799055382378643,
+      "npc_speed_kmh_actual": 8.899732477914682
+    },
+    {
+      "timestamp_s": 7.600000113248825,
+      "distance_m": 74.35665051593719,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0107421875,
+      "ego_speed_kmh_actual": 28.906328068064667,
+      "npc_speed_kmh_actual": 8.466182997939665
+    },
+    {
+      "timestamp_s": 7.650000113993883,
+      "distance_m": 74.5961759545699,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.303924560546875,
+      "ego_speed_kmh_actual": 29.193226104219406,
+      "npc_speed_kmh_actual": 9.05381974807675
+    },
+    {
+      "timestamp_s": 7.700000114738941,
+      "distance_m": 74.81247767401135,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.4243312662692915,
+      "ego_speed_kmh_actual": 29.208855078795477,
+      "npc_speed_kmh_actual": 10.378497642407915
+    },
+    {
+      "timestamp_s": 7.750000115483999,
+      "distance_m": 75.03929869070176,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3915596950591862,
+      "ego_speed_kmh_actual": 29.35692740707368,
+      "npc_speed_kmh_actual": 4.3773163991860455
+    },
+    {
+      "timestamp_s": 7.800000116229057,
+      "distance_m": 75.35607061756413,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3463258638876141,
+      "ego_speed_kmh_actual": 29.39919668945288,
+      "npc_speed_kmh_actual": 2.418507939839817
+    },
+    {
+      "timestamp_s": 7.850000116974115,
+      "distance_m": 75.64784431152313,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3015142478488997,
+      "ego_speed_kmh_actual": 29.38330320669013,
+      "npc_speed_kmh_actual": 1.6041760003767396
+    },
+    {
+      "timestamp_s": 7.900000117719173,
+      "distance_m": 75.94471862771034,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.2615098536534788,
+      "ego_speed_kmh_actual": 29.201721438007883,
+      "npc_speed_kmh_actual": 1.1314600891221875
+    },
+    {
+      "timestamp_s": 7.9500001184642315,
+      "distance_m": 76.22287552076565,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.2277401294795709,
+      "ego_speed_kmh_actual": 28.92142448890598,
+      "npc_speed_kmh_actual": 0.9589526087867164
+    },
+    {
+      "timestamp_s": 8.00000011920929,
+      "distance_m": 76.48608312604468,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.2061157718708273,
+      "ego_speed_kmh_actual": 28.784317241655483,
+      "npc_speed_kmh_actual": 0.10800479664875093
+    },
+    {
+      "timestamp_s": 8.050000119954348,
+      "distance_m": 76.73681438117802,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.19375307610243908,
+      "ego_speed_kmh_actual": 28.779631279496083,
+      "npc_speed_kmh_actual": 0.09818470084867248
+    },
+    {
+      "timestamp_s": 8.100000120699406,
+      "distance_m": 76.96952879657402,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.18512495456889155,
+      "ego_speed_kmh_actual": 28.78246213431262,
+      "npc_speed_kmh_actual": 0.3462645922569869
+    },
+    {
+      "timestamp_s": 8.150000121444464,
+      "distance_m": 77.18418724793538,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.18464202606628533,
+      "ego_speed_kmh_actual": 28.939436362933517,
+      "npc_speed_kmh_actual": 0.43865972551213633
+    },
+    {
+      "timestamp_s": 8.200000122189522,
+      "distance_m": 77.38374960713963,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.18853351287543774,
+      "ego_speed_kmh_actual": 29.02630661319826,
+      "npc_speed_kmh_actual": 0.5906436395872517
+    },
+    {
+      "timestamp_s": 8.25000012293458,
+      "distance_m": 77.56954337626378,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.19206320177181624,
+      "ego_speed_kmh_actual": 29.223162029993716,
+      "npc_speed_kmh_actual": 0.5488300153494359
+    },
+    {
+      "timestamp_s": 8.300000123679638,
+      "distance_m": 77.74430154885704,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.19868016463351523,
+      "ego_speed_kmh_actual": 29.341031776643593,
+      "npc_speed_kmh_actual": 0.47955865401638387
+    },
+    {
+      "timestamp_s": 8.350000124424696,
+      "distance_m": 77.90592517000975,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.2056102272526914,
+      "ego_speed_kmh_actual": 29.557917514033523,
+      "npc_speed_kmh_actual": 0.6803965601534293
+    },
+    {
+      "timestamp_s": 8.400000125169754,
+      "distance_m": 78.05794879623721,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.20744483488851984,
+      "ego_speed_kmh_actual": 29.660053577258036,
+      "npc_speed_kmh_actual": 0.6334140789138321
+    },
+    {
+      "timestamp_s": 8.450000125914812,
+      "distance_m": 78.20073841731899,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.20846119622183323,
+      "ego_speed_kmh_actual": 29.875383846853573,
+      "npc_speed_kmh_actual": 0.5316860976903527
+    },
+    {
+      "timestamp_s": 8.50000012665987,
+      "distance_m": 78.33562226906648,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.20535475211590892,
+      "ego_speed_kmh_actual": 29.96518241933464,
+      "npc_speed_kmh_actual": 0.5636549743333118
+    },
+    {
+      "timestamp_s": 8.550000127404928,
+      "distance_m": 78.46188156690744,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.19328832303290255,
+      "ego_speed_kmh_actual": 30.159560689382136,
+      "npc_speed_kmh_actual": 0.5803811962552434
+    },
+    {
+      "timestamp_s": 8.600000128149986,
+      "distance_m": 78.58174176657046,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.17649893786597204,
+      "ego_speed_kmh_actual": 30.187410858541305,
+      "npc_speed_kmh_actual": 0.5467036250373339
+    },
+    {
+      "timestamp_s": 8.650000128895044,
+      "distance_m": 78.69547960298122,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.15237211647490767,
+      "ego_speed_kmh_actual": 30.133372784035195,
+      "npc_speed_kmh_actual": 0.598852801419192
+    },
+    {
+      "timestamp_s": 8.700000129640102,
+      "distance_m": 78.80277742047674,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.116058349609375,
+      "ego_speed_kmh_actual": 29.80430299326205,
+      "npc_speed_kmh_actual": 0.48087329460001793
+    },
+    {
+      "timestamp_s": 8.75000013038516,
+      "distance_m": 78.90454774580763,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.083282470703125,
+      "ego_speed_kmh_actual": 29.522069709252097,
+      "npc_speed_kmh_actual": 0.473964594678386
+    },
+    {
+      "timestamp_s": 8.800000131130219,
+      "distance_m": 79.00173260002751,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.056793212890625,
+      "ego_speed_kmh_actual": 29.16807347598153,
+      "npc_speed_kmh_actual": 0.47044913124452453
+    },
+    {
+      "timestamp_s": 8.850000131875277,
+      "distance_m": 79.09555568719036,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.03564453125,
+      "ego_speed_kmh_actual": 29.05755000353526,
+      "npc_speed_kmh_actual": 0.45064458526117646
+    },
+    {
+      "timestamp_s": 8.900000132620335,
+      "distance_m": 79.18564356836755,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.018890380859375,
+      "ego_speed_kmh_actual": 28.91248537838693,
+      "npc_speed_kmh_actual": 0.4592496032471104
+    },
+    {
+      "timestamp_s": 8.950000133365393,
+      "distance_m": 79.27358107917674,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.006011962890625,
+      "ego_speed_kmh_actual": 28.963757687648542,
+      "npc_speed_kmh_actual": 0.5787230348257146
+    },
+    {
+      "timestamp_s": 9.00000013411045,
+      "distance_m": 79.36141661250595,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0037841796875,
+      "ego_speed_kmh_actual": 28.943831450092723,
+      "npc_speed_kmh_actual": 0.3946087445858075
+    },
+    {
+      "timestamp_s": 9.050000134855509,
+      "distance_m": 79.45059737629941,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.010986328125,
+      "ego_speed_kmh_actual": 29.086964734463606,
+      "npc_speed_kmh_actual": 0.40250569676441
+    },
+    {
+      "timestamp_s": 9.100000135600567,
+      "distance_m": 79.53959913951981,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.01605224609375,
+      "ego_speed_kmh_actual": 29.133804061202245,
+      "npc_speed_kmh_actual": 0.4809171342545284
+    },
+    {
+      "timestamp_s": 9.150000136345625,
+      "distance_m": 79.62984837153103,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0194091796875,
+      "ego_speed_kmh_actual": 29.32166918540369,
+      "npc_speed_kmh_actual": 0.4425405954088499
+    },
+    {
+      "timestamp_s": 9.200000137090683,
+      "distance_m": 79.72168484690447,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0213623046875,
+      "ego_speed_kmh_actual": 29.397464102096187,
+      "npc_speed_kmh_actual": 0.3465214615049417
+    },
+    {
+      "timestamp_s": 9.250000137835741,
+      "distance_m": 79.81607253689096,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.02227783203125,
+      "ego_speed_kmh_actual": 29.60025972847332,
+      "npc_speed_kmh_actual": 0.26863406165717296
+    },
+    {
+      "timestamp_s": 9.300000138580799,
+      "distance_m": 79.91201183264657,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.022308349609375,
+      "ego_speed_kmh_actual": 29.682129719076176,
+      "npc_speed_kmh_actual": 0.29904405291621805
+    },
+    {
+      "timestamp_s": 9.350000139325857,
+      "distance_m": 80.00992172630593,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.021728515625,
+      "ego_speed_kmh_actual": 29.88255112903307,
+      "npc_speed_kmh_actual": 0.26665202927687903
+    },
+    {
+      "timestamp_s": 9.400000140070915,
+      "distance_m": 80.10988449026297,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0206298828125,
+      "ego_speed_kmh_actual": 29.957799540676486,
+      "npc_speed_kmh_actual": 0.33133891328104054
+    },
+    {
+      "timestamp_s": 9.450000140815973,
+      "distance_m": 80.21218494705262,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.01922607421875,
+      "ego_speed_kmh_actual": 30.146828388853706,
+      "npc_speed_kmh_actual": 0.30398622929178176
+    },
+    {
+      "timestamp_s": 9.500000141561031,
+      "distance_m": 80.3160797945971,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.01763916015625,
+      "ego_speed_kmh_actual": 30.163880519938427,
+      "npc_speed_kmh_actual": 0.3066991353458852
+    },
+    {
+      "timestamp_s": 9.55000014230609,
+      "distance_m": 80.42219460878813,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.015869140625,
+      "ego_speed_kmh_actual": 30.107567115677035,
+      "npc_speed_kmh_actual": 0.27603488360845907
+    },
+    {
+      "timestamp_s": 9.600000143051147,
+      "distance_m": 80.52853483498978,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.014190673828125,
+      "ego_speed_kmh_actual": 29.773949220993764,
+      "npc_speed_kmh_actual": 0.3253308349333198
+    },
+    {
+      "timestamp_s": 9.650000143796206,
+      "distance_m": 80.63586446498003,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.012542724609375,
+      "ego_speed_kmh_actual": 29.488760420812223,
+      "npc_speed_kmh_actual": 0.2795324328345147
+    },
+    {
+      "timestamp_s": 9.700000144541264,
+      "distance_m": 80.74382170048152,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.010986328125,
+      "ego_speed_kmh_actual": 29.130373135383437,
+      "npc_speed_kmh_actual": 0.4406074975689603
+    },
+    {
+      "timestamp_s": 9.750000145286322,
+      "distance_m": 80.85051307719317,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.009552001953125,
+      "ego_speed_kmh_actual": 29.017748522757678,
+      "npc_speed_kmh_actual": 0.4287792292685135
+    },
+    {
+      "timestamp_s": 9.80000014603138,
+      "distance_m": 80.95829955057755,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0081787109375,
+      "ego_speed_kmh_actual": 28.870418710003122,
+      "npc_speed_kmh_actual": 0.4897956225276361
+    },
+    {
+      "timestamp_s": 9.850000146776438,
+      "distance_m": 81.06822184622892,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0069580078125,
+      "ego_speed_kmh_actual": 28.920880454759455,
+      "npc_speed_kmh_actual": 0.362782959221126
+    },
+    {
+      "timestamp_s": 9.900000147521496,
+      "distance_m": 81.17938139813914,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00592041015625,
+      "ego_speed_kmh_actual": 28.900561170847855,
+      "npc_speed_kmh_actual": 0.5369359893567448
+    },
+    {
+      "timestamp_s": 9.950000148266554,
+      "distance_m": 81.29246511688306,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00494384765625,
+      "ego_speed_kmh_actual": 29.044317012844665,
+      "npc_speed_kmh_actual": 0.4373904095903634
+    },
+    {
+      "timestamp_s": 10.000000149011612,
+      "distance_m": 81.40899469776575,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.004058837890625,
+      "ego_speed_kmh_actual": 29.09222735512927,
+      "npc_speed_kmh_actual": 0.5457875830623112
+    },
+    {
+      "timestamp_s": 10.05000014975667,
+      "distance_m": 81.52682268840852,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.003326416015625,
+      "ego_speed_kmh_actual": 29.281820795448226,
+      "npc_speed_kmh_actual": 0.5297085362468118
+    },
+    {
+      "timestamp_s": 10.100000150501728,
+      "distance_m": 81.64744421378536,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.002655029296875,
+      "ego_speed_kmh_actual": 29.35957840206399,
+      "npc_speed_kmh_actual": 0.42373108926751507
+    },
+    {
+      "timestamp_s": 10.150000151246786,
+      "distance_m": 81.77054641643747,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.002105712890625,
+      "ego_speed_kmh_actual": 29.564709364576217,
+      "npc_speed_kmh_actual": 0.556613775660464
+    },
+    {
+      "timestamp_s": 10.200000151991844,
+      "distance_m": 81.8961826563834,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.001617431640625,
+      "ego_speed_kmh_actual": 29.6489492166995,
+      "npc_speed_kmh_actual": 0.5034776255522636
+    },
+    {
+      "timestamp_s": 10.250000152736902,
+      "distance_m": 82.0244115800165,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.001220703125,
+      "ego_speed_kmh_actual": 29.851907138047476,
+      "npc_speed_kmh_actual": 0.6036498440158368
+    },
+    {
+      "timestamp_s": 10.30000015348196,
+      "distance_m": 82.15553155557872,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.000946044921875,
+      "ego_speed_kmh_actual": 29.92957122310459,
+      "npc_speed_kmh_actual": 0.6055110088304884
+    },
+    {
+      "timestamp_s": 10.350000154227018,
+      "distance_m": 82.28772722547426,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00067138671875,
+      "ego_speed_kmh_actual": 30.12104723288768,
+      "npc_speed_kmh_actual": 0.563844913909516
+    },
+    {
+      "timestamp_s": 10.400000154972076,
+      "distance_m": 82.42446908993442,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00042724609375,
+      "ego_speed_kmh_actual": 30.14070137914893,
+      "npc_speed_kmh_actual": 0.45602844364124356
+    },
+    {
+      "timestamp_s": 10.450000155717134,
+      "distance_m": 82.56323438714276,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.000213623046875,
+      "ego_speed_kmh_actual": 30.0866305701953,
+      "npc_speed_kmh_actual": 0.4655798626084498
+    },
+    {
+      "timestamp_s": 10.500000156462193,
+      "distance_m": 82.70315409663904,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 9.1552734375e-05,
+      "ego_speed_kmh_actual": 29.75474684997963,
+      "npc_speed_kmh_actual": 0.5343659053672504
+    },
+    {
+      "timestamp_s": 10.55000015720725,
+      "distance_m": 82.84381144376592,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.470760234693017,
+      "npc_speed_kmh_actual": 0.4557319930829464
+    },
+    {
+      "timestamp_s": 10.600000157952309,
+      "distance_m": 82.98382711522575,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0,
+      "ego_speed_kmh_actual": 29.11323409202292,
+      "npc_speed_kmh_actual": 0.5353213344655421
+    },
+    {
+      "timestamp_s": 10.650000158697367,
+      "distance_m": 83.12465678300241,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.0,
+      "ego_speed_kmh_actual": 29.001533946496306,
+      "npc_speed_kmh_actual": 0.55787898177587
+    },
+    {
+      "timestamp_s": 10.700000159442425,
+      "distance_m": 83.26635254109823,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.0517578125e-05,
+      "ego_speed_kmh_actual": 28.855123930442204,
+      "npc_speed_kmh_actual": 0.5127113876403049
+    },
+    {
+      "timestamp_s": 10.750000160187483,
+      "distance_m": 83.41083270585143,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 3.0517578125e-05,
+      "ego_speed_kmh_actual": 28.906598290972916,
+      "npc_speed_kmh_actual": 0.43813226291958085
+    },
+    {
+      "timestamp_s": 10.800000160932541,
+      "distance_m": 83.55647072603048,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.887272647776175,
+      "npc_speed_kmh_actual": 0.5235928033643538
+    },
+    {
+      "timestamp_s": 10.850000161677599,
+      "distance_m": 83.70410646191918,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.032055282831276,
+      "npc_speed_kmh_actual": 0.4849296925269633
+    },
+    {
+      "timestamp_s": 10.900000162422657,
+      "distance_m": 83.85401810538693,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.080930709860976,
+      "npc_speed_kmh_actual": 0.46493083732575313
+    },
+    {
+      "timestamp_s": 10.950000163167715,
+      "distance_m": 84.00596523716155,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.27148857179934,
+      "npc_speed_kmh_actual": 0.44691174895231817
+    },
+    {
+      "timestamp_s": 11.000000163912773,
+      "distance_m": 84.16038856733367,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.350140381985085,
+      "npc_speed_kmh_actual": 0.5450384126730645
+    },
+    {
+      "timestamp_s": 11.050000164657831,
+      "distance_m": 84.31794274201984,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.556144334740893,
+      "npc_speed_kmh_actual": 0.4985780016206931
+    },
+    {
+      "timestamp_s": 11.10000016540289,
+      "distance_m": 84.47772178199222,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.641161348618237,
+      "npc_speed_kmh_actual": 0.3608954563939189
+    },
+    {
+      "timestamp_s": 11.150000166147947,
+      "distance_m": 84.64054583172478,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.844868471903716,
+      "npc_speed_kmh_actual": 0.42952174246640185
+    },
+    {
+      "timestamp_s": 11.200000166893005,
+      "distance_m": 84.80370150033235,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.923200991638208,
+      "npc_speed_kmh_actual": 0.6065433905479144
+    },
+    {
+      "timestamp_s": 11.250000167638063,
+      "distance_m": 84.96874161440537,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 30.115314105307043,
+      "npc_speed_kmh_actual": 0.6481768152137128
+    },
+    {
+      "timestamp_s": 11.300000168383121,
+      "distance_m": 85.13577229769999,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 30.13560791338538,
+      "npc_speed_kmh_actual": 0.5560848412278062
+    },
+    {
+      "timestamp_s": 11.35000016912818,
+      "distance_m": 85.30497541808303,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 30.08207016325244,
+      "npc_speed_kmh_actual": 0.5477774211463486
+    },
+    {
+      "timestamp_s": 11.400000169873238,
+      "distance_m": 85.47842014720592,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.750602344063307,
+      "npc_speed_kmh_actual": 0.06227787822845764
+    },
+    {
+      "timestamp_s": 11.450000170618296,
+      "distance_m": 85.65438347714803,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.466894153172206,
+      "npc_speed_kmh_actual": 0.0027053870105358153
+    },
+    {
+      "timestamp_s": 11.500000171363354,
+      "distance_m": 85.8299097499613,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.109560397683758,
+      "npc_speed_kmh_actual": 0.005586525469777102
+    },
+    {
+      "timestamp_s": 11.550000172108412,
+      "distance_m": 86.00569892685657,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.99806290014224,
+      "npc_speed_kmh_actual": 0.002630231988403723
+    },
+    {
+      "timestamp_s": 11.60000017285347,
+      "distance_m": 86.18228837545858,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.851852038939352,
+      "npc_speed_kmh_actual": 0.0033286767889828335
+    },
+    {
+      "timestamp_s": 11.650000173598528,
+      "distance_m": 86.36020716630468,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.90354614604918,
+      "npc_speed_kmh_actual": 0.0032679202940546757
+    },
+    {
+      "timestamp_s": 11.700000174343586,
+      "distance_m": 86.53968790961041,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.884429935097618,
+      "npc_speed_kmh_actual": 0.0017044970072271376
+    },
+    {
+      "timestamp_s": 11.750000175088644,
+      "distance_m": 86.72116487995095,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.029439166662428,
+      "npc_speed_kmh_actual": 0.0018498034420219188
+    },
+    {
+      "timestamp_s": 11.800000175833702,
+      "distance_m": 86.9046694151362,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.078524020782567,
+      "npc_speed_kmh_actual": 0.0002118085154355582
+    },
+    {
+      "timestamp_s": 11.85000017657876,
+      "distance_m": 87.09055532215864,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.269291308994017,
+      "npc_speed_kmh_actual": 0.0028388196422505854
+    },
+    {
+      "timestamp_s": 11.900000177323818,
+      "distance_m": 87.27812060070316,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.348128512971428,
+      "npc_speed_kmh_actual": 0.1792145591542404
+    },
+    {
+      "timestamp_s": 11.950000178068876,
+      "distance_m": 87.4656792783987,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.554317859296763,
+      "npc_speed_kmh_actual": 0.25343304630796804
+    },
+    {
+      "timestamp_s": 12.000000178813934,
+      "distance_m": 87.65765449538684,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.63949966777105,
+      "npc_speed_kmh_actual": 0.008997146393726844
+    },
+    {
+      "timestamp_s": 12.050000179558992,
+      "distance_m": 87.85235528644397,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.843371585514372,
+      "npc_speed_kmh_actual": 0.0676888604408742
+    },
+    {
+      "timestamp_s": 12.10000018030405,
+      "distance_m": 88.04887635978741,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.921844867371693,
+      "npc_speed_kmh_actual": 0.13153993921372584
+    },
+    {
+      "timestamp_s": 12.150000181049109,
+      "distance_m": 88.2472264355345,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 30.114091876665913,
+      "npc_speed_kmh_actual": 0.08809353523980888
+    },
+    {
+      "timestamp_s": 12.200000181794167,
+      "distance_m": 88.4481794279361,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 30.134519580517342,
+      "npc_speed_kmh_actual": 0.010499176414318087
+    },
+    {
+      "timestamp_s": 12.250000182539225,
+      "distance_m": 88.65155238649194,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 30.081091693555845,
+      "npc_speed_kmh_actual": 0.00534250609625813
+    },
+    {
+      "timestamp_s": 12.300000183284283,
+      "distance_m": 88.85549311162453,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.749709705001063,
+      "npc_speed_kmh_actual": 0.0008666443711291896
+    },
+    {
+      "timestamp_s": 12.35000018402934,
+      "distance_m": 89.05870695723196,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.466059878938033,
+      "npc_speed_kmh_actual": 0.0025400702862639502
+    },
+    {
+      "timestamp_s": 12.400000184774399,
+      "distance_m": 89.26102734276006,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.108767322153405,
+      "npc_speed_kmh_actual": 0.0024576924929667963
+    },
+    {
+      "timestamp_s": 12.450000185519457,
+      "distance_m": 89.46203075719238,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.99731788977858,
+      "npc_speed_kmh_actual": 0.04170345718272144
+    },
+    {
+      "timestamp_s": 12.500000186264515,
+      "distance_m": 89.66332763805904,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.851155093756653,
+      "npc_speed_kmh_actual": 0.1319194946933997
+    },
+    {
+      "timestamp_s": 12.550000187009573,
+      "distance_m": 89.86699762293625,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.902904132476227,
+      "npc_speed_kmh_actual": 0.00065916428193185
+    },
+    {
+      "timestamp_s": 12.600000187754631,
+      "distance_m": 90.0722747922836,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 28.883832553482915,
+      "npc_speed_kmh_actual": 0.0017726759333845088
+    },
+    {
+      "timestamp_s": 12.650000188499689,
+      "distance_m": 90.27827004817566,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.028882983786744,
+      "npc_speed_kmh_actual": 0.13559375024216347
+    },
+    {
+      "timestamp_s": 12.700000189244747,
+      "distance_m": 90.48583411640844,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.078015903093153,
+      "npc_speed_kmh_actual": 0.006381323004013055
+    },
+    {
+      "timestamp_s": 12.750000189989805,
+      "distance_m": 90.69517353801416,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.26883125649724,
+      "npc_speed_kmh_actual": 0.08490140269848608
+    },
+    {
+      "timestamp_s": 12.800000190734863,
+      "distance_m": 90.90795898177798,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.3477130924354,
+      "npc_speed_kmh_actual": 0.19019202237757313
+    },
+    {
+      "timestamp_s": 12.850000191479921,
+      "distance_m": 91.12315980451413,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.553943637490836,
+      "npc_speed_kmh_actual": 0.003345064192241872
+    },
+    {
+      "timestamp_s": 12.90000019222498,
+      "distance_m": 91.34061828003483,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.639159778235832,
+      "npc_speed_kmh_actual": 0.005528424483154757
+    },
+    {
+      "timestamp_s": 12.950000192970037,
+      "distance_m": 91.56065273458958,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.843066028256654,
+      "npc_speed_kmh_actual": 0.00018110582695165313
+    },
+    {
+      "timestamp_s": 13.000000193715096,
+      "distance_m": 91.78305766646837,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 29.921570209165413,
+      "npc_speed_kmh_actual": 0.04565524294371089
+    },
+    {
+      "timestamp_s": 13.050000194460154,
+      "distance_m": 92.00804787906365,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 6.103515625e-05,
+      "ego_speed_kmh_actual": 30.113851550738076,
+      "npc_speed_kmh_actual": 0.09272566763807961
+    },
+    {
+      "timestamp_s": 13.100000195205212,
+      "distance_m": 92.23356214170124,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.00018310546875,
+      "ego_speed_kmh_actual": 30.134295327006278,
+      "npc_speed_kmh_actual": 0.1539530718991074
+    },
+    {
+      "timestamp_s": 13.15000019595027,
+      "distance_m": 92.4618966792341,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.000762939453125,
+      "ego_speed_kmh_actual": 30.08041466057268,
+      "npc_speed_kmh_actual": 0.005662206279906222
+    },
+    {
+      "timestamp_s": 13.200000196695328,
+      "distance_m": 92.68847381453574,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.002777099609375,
+      "ego_speed_kmh_actual": 29.747259947103828,
+      "npc_speed_kmh_actual": 0.008513463034633455
+    },
+    {
+      "timestamp_s": 13.250000197440386,
+      "distance_m": 92.91208017856525,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.007232666015625,
+      "ego_speed_kmh_actual": 29.457256340174705,
+      "npc_speed_kmh_actual": 0.008225954696593723
+    },
+    {
+      "timestamp_s": 13.300000198185444,
+      "distance_m": 93.13152650314542,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.014984130859375,
+      "ego_speed_kmh_actual": 29.094669185413057,
+      "npc_speed_kmh_actual": 0.009745427847203926
+    },
+    {
+      "timestamp_s": 13.350000198930502,
+      "distance_m": 93.34644860069895,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.02740478515625,
+      "ego_speed_kmh_actual": 28.966302584866373,
+      "npc_speed_kmh_actual": 0.00259754421101179
+    },
+    {
+      "timestamp_s": 13.40000019967556,
+      "distance_m": 93.55690752814999,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.045257568359375,
+      "ego_speed_kmh_actual": 28.803120678962873,
+      "npc_speed_kmh_actual": 0.02973784464456272
+    },
+    {
+      "timestamp_s": 13.450000200420618,
+      "distance_m": 93.76243247561548,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.06982421875,
+      "ego_speed_kmh_actual": 28.82811772175342,
+      "npc_speed_kmh_actual": 0.019088991432045718
+    },
+    {
+      "timestamp_s": 13.500000201165676,
+      "distance_m": 93.96281565538303,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.101715087890625,
+      "ego_speed_kmh_actual": 28.790831820810745,
+      "npc_speed_kmh_actual": 0.0041378932938811825
+    },
+    {
+      "timestamp_s": 13.550000201910734,
+      "distance_m": 94.15739393924615,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.1372806091686698,
+      "ego_speed_kmh_actual": 28.90185725673321,
+      "npc_speed_kmh_actual": 0.006908394749470256
+    },
+    {
+      "timestamp_s": 13.600000202655792,
+      "distance_m": 94.34592260508036,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.1686444918923371,
+      "ego_speed_kmh_actual": 28.925723028982866,
+      "npc_speed_kmh_actual": 0.0
+    },
+    {
+      "timestamp_s": 13.65000020340085,
+      "distance_m": 94.52781122670602,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.19703171810033382,
+      "ego_speed_kmh_actual": 29.08451794629713,
+      "npc_speed_kmh_actual": 0.009633549907609402
+    },
+    {
+      "timestamp_s": 13.700000204145908,
+      "distance_m": 94.70259555895615,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.2204361103631527,
+      "ego_speed_kmh_actual": 29.138784848372048,
+      "npc_speed_kmh_actual": 0.012963786371358714
+    },
+    {
+      "timestamp_s": 13.750000204890966,
+      "distance_m": 94.87029853757923,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.24172253110646125,
+      "ego_speed_kmh_actual": 29.321281076626352,
+      "npc_speed_kmh_actual": 0.01003757757938933
+    },
+    {
+      "timestamp_s": 13.800000205636024,
+      "distance_m": 95.03033320959793,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.26029642660978425,
+      "ego_speed_kmh_actual": 29.387293764624467,
+      "npc_speed_kmh_actual": 0.008920786819090937
+    },
+    {
+      "timestamp_s": 13.850000206381083,
+      "distance_m": 95.18185646125494,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.274975273758173,
+      "ego_speed_kmh_actual": 29.556751050460125,
+      "npc_speed_kmh_actual": 0.01305880520367784
+    },
+    {
+      "timestamp_s": 13.90000020712614,
+      "distance_m": 95.3249626648453,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.2880865545821507,
+      "ego_speed_kmh_actual": 29.625218607513343,
+      "npc_speed_kmh_actual": 0.006518575325972415
+    },
+    {
+      "timestamp_s": 13.950000207871199,
+      "distance_m": 95.45884991624757,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.2994739063033194,
+      "ego_speed_kmh_actual": 29.78599675069441,
+      "npc_speed_kmh_actual": 0.010058696946114314
+    },
+    {
+      "timestamp_s": 14.000000208616257,
+      "distance_m": 95.58285259919218,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.307294377238577,
+      "ego_speed_kmh_actual": 29.828757102402097,
+      "npc_speed_kmh_actual": 0.008873281543520021
+    },
+    {
+      "timestamp_s": 14.050000209361315,
+      "distance_m": 95.69678861119652,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.31474571007947816,
+      "ego_speed_kmh_actual": 29.981570249656695,
+      "npc_speed_kmh_actual": 0.005598896427284967
+    },
+    {
+      "timestamp_s": 14.100000210106373,
+      "distance_m": 95.80031808498637,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3209717109657504,
+      "ego_speed_kmh_actual": 30.01155774517839,
+      "npc_speed_kmh_actual": 0.011589019222588976
+    },
+    {
+      "timestamp_s": 14.150000210851431,
+      "distance_m": 95.89208699933971,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3246987710772373,
+      "ego_speed_kmh_actual": 30.08101908149089,
+      "npc_speed_kmh_actual": 0.009590021656359074
+    },
+    {
+      "timestamp_s": 14.200000211596489,
+      "distance_m": 95.97218120653037,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3288530937243195,
+      "ego_speed_kmh_actual": 29.870436097955324,
+      "npc_speed_kmh_actual": 0.00658078913087089
+    },
+    {
+      "timestamp_s": 14.250000212341547,
+      "distance_m": 96.03946851832592,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.33271171767501073,
+      "ego_speed_kmh_actual": 29.616517309378622,
+      "npc_speed_kmh_actual": 0.0074706291539325806
+    },
+    {
+      "timestamp_s": 14.300000213086605,
+      "distance_m": 96.09368071460189,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.33525453889342316,
+      "ego_speed_kmh_actual": 29.286138459393218,
+      "npc_speed_kmh_actual": 0.007679997376185166
+    },
+    {
+      "timestamp_s": 14.350000213831663,
+      "distance_m": 96.1349238383413,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.3397232968472963,
+      "ego_speed_kmh_actual": 29.166006142512636,
+      "npc_speed_kmh_actual": 0.00659536851140668
+    },
+    {
+      "timestamp_s": 14.400000214576721,
+      "distance_m": 96.16345310837907,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.34396874868980376,
+      "ego_speed_kmh_actual": 29.010424275425233,
+      "npc_speed_kmh_actual": 0.006504322842802255
+    },
+    {
+      "timestamp_s": 14.45000021532178,
+      "distance_m": 96.17869746997702,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 0.0,
+      "lane_deviation_m": 0.34937729310149734,
+      "ego_speed_kmh_actual": 29.018472326159333,
+      "npc_speed_kmh_actual": 0.008452472983154434
+    },
+    {
+      "timestamp_s": 14.500000216066837,
+      "distance_m": 96.18113409372405,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.045580665972821,
+      "lane_deviation_m": 0.3564267878391547,
+      "ego_speed_kmh_actual": 28.97589022888347,
+      "npc_speed_kmh_actual": 0.008379091554364644
+    },
+    {
+      "timestamp_s": 14.550000216811895,
+      "distance_m": 96.17012492807412,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.06415028321883,
+      "lane_deviation_m": 0.3638434841286653,
+      "ego_speed_kmh_actual": 29.05749117569969,
+      "npc_speed_kmh_actual": 0.0020050165876007615
+    },
+    {
+      "timestamp_s": 14.600000217556953,
+      "distance_m": 96.14609648115848,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.068196466727453,
+      "lane_deviation_m": 0.3723419272537285,
+      "ego_speed_kmh_actual": 29.073028744811523,
+      "npc_speed_kmh_actual": 0.013976416706425403
+    },
+    {
+      "timestamp_s": 14.650000218302011,
+      "distance_m": 96.10832952916414,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.107019352173472,
+      "lane_deviation_m": 0.3808953890129487,
+      "ego_speed_kmh_actual": 29.2002926549065,
+      "npc_speed_kmh_actual": 0.014244712929839679
+    },
+    {
+      "timestamp_s": 14.70000021904707,
+      "distance_m": 96.05699478762988,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.114661316736953,
+      "lane_deviation_m": 0.3862664470470918,
+      "ego_speed_kmh_actual": 29.228804512285524,
+      "npc_speed_kmh_actual": 0.005381064079606923
+    },
+    {
+      "timestamp_s": 14.750000219792128,
+      "distance_m": 95.99181421685951,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.160800796747534,
+      "lane_deviation_m": 0.39243154185896856,
+      "ego_speed_kmh_actual": 29.381717056571368,
+      "npc_speed_kmh_actual": 0.014612180089622659
+    },
+    {
+      "timestamp_s": 14.800000220537186,
+      "distance_m": 95.91327322995771,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.170498656727727,
+      "lane_deviation_m": 0.3980343702605751,
+      "ego_speed_kmh_actual": 29.424694081923874,
+      "npc_speed_kmh_actual": 0.009763515164681786
+    },
+    {
+      "timestamp_s": 14.850000221282244,
+      "distance_m": 95.82014269795891,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.205647297076307,
+      "lane_deviation_m": 0.4009554022250086,
+      "ego_speed_kmh_actual": 29.554664546263226,
+      "npc_speed_kmh_actual": 0.009158613062182642
+    },
+    {
+      "timestamp_s": 14.900000222027302,
+      "distance_m": 95.71353860031044,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.22374447768719,
+      "lane_deviation_m": 0.40447796764419763,
+      "ego_speed_kmh_actual": 29.608898025771154,
+      "npc_speed_kmh_actual": 0.0036882034787406245
+    },
+    {
+      "timestamp_s": 14.95000022277236,
+      "distance_m": 95.59273876276212,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.260022905111,
+      "lane_deviation_m": 0.4079593432816182,
+      "ego_speed_kmh_actual": 29.739085552934224,
+      "npc_speed_kmh_actual": 0.0010203520410927537
+    },
+    {
+      "timestamp_s": 15.000000223517418,
+      "distance_m": 95.45766036370574,
+      "ttc_s": Infinity,
+      "closing_speed_mps": 8.265080703775556,
+      "lane_deviation_m": 0.4084264967659692,
+      "ego_speed_kmh_actual": 29.759403694722955,
+      "npc_speed_kmh_actual": 0.007434784463123552
+    }
+  ],
+  "generation_time_s": 19.705862799999977,
+  "llm_retry_count": 0
+}

@@ -1,0 +1,106 @@
+{
+  "research_title": "An LLM-Driven Generative-to-Verification Framework for Closed-Loop Safety Validation of Autonomous Vehicles",
+  "protocol_version": "1.0-frozen",
+  "frozen_on": "2026-10-30",
+  "environment": {
+    "operating_system": "Windows 10",
+    "python": "3.7.9",
+    "carla_server": "0.9.15",
+    "carla_python_api": "0.9.15",
+    "ollama_model": "llama3.1:8b",
+    "gpu": "NVIDIA GeForce RTX 3050 Ti Laptop GPU, 4 GB",
+    "carla_launch_profile": "-quality-level=Low -dx11 -windowed -ResX=640 -ResY=480 -nosound -carla-rpc-port=2000 -carla-streaming-port=2001"
+  },
+  "carla": {
+    "host": "127.0.0.1",
+    "rpc_port": 2000,
+    "streaming_port": 2001,
+    "map": "Town01",
+    "fixed_delta_seconds": 0.05,
+    "ego_blueprint": "vehicle.tesla.model3",
+    "npc_blueprint": "vehicle.audi.tt",
+    "weather": "ClearNoon",
+    "traffic_density_label": "low",
+    "traffic_density_is_simulated": false,
+    "controller": "Deterministic waypoint-following longitudinal controller; target speed commands and actual per-tick speeds retained"
+  },
+  "scenario": {
+    "scenario_type": "cut_in",
+    "bounds": {
+      "ego_speed_kmh": [20, 60],
+      "npc_speed_kmh": [15, 60],
+      "initial_distance_m": [5, 40],
+      "cut_in_time_s": [2, 8],
+      "simulation_duration_s": [15, 15]
+    },
+    "ego_lane": 1,
+    "npc_lane": 2,
+    "weather_values": ["clear"],
+    "traffic_density_values": ["low"]
+  },
+  "safety": {
+    "critical_ttc_threshold_s": 1.0,
+    "near_critical_ttc_threshold_s": 2.0,
+    "small_distance_threshold_m": 8.0,
+    "ttc_lateral_corridor_m": 2.5,
+    "high_closing_speed_threshold_mps": 5.0,
+    "scenario_memory_similarity_threshold": 0.995,
+    "scenario_memory_history_size": 10,
+    "critical_scenario_definition": "valid completed CARLA run with a collision or finite minimum TTC below 1.0 s",
+    "safety_violation_definition": "valid completed CARLA run with a collision, finite minimum TTC below 1.0 s, or minimum inter-vehicle distance below 8.0 m"
+  },
+  "methods": [
+    "random",
+    "search_only",
+    "llm_only",
+    "scenic_dsl",
+    "chatscene",
+    "proposed"
+  ],
+  "budget": {
+    "independent_master_seeds": [4101, 4102, 4103, 4104, 4105],
+    "target_valid_completed_simulations_per_method_per_seed": 10,
+    "maximum_attempts_per_method_per_seed": 12,
+    "target_valid_completed_simulations_per_method": 50,
+    "target_total_valid_completed_simulations": 300,
+    "attempts_are_preserved": true,
+    "resume_policy": "Resume the same experiment ID and master seed; archived config equality is enforced; terminal attempts are skipped; orphaned starts are finalized as interrupted; valid completed result rows are never rerun."
+  },
+  "metric_definitions": {
+    "critical_scenario_discovery_rate": "critical scenarios / valid completed CARLA simulations; a higher rate indicates more discovery of predefined critical cases, not greater operational safety",
+    "collision_rate": "collision runs / valid completed CARLA simulations; reported as a scenario severity measure, not a standalone generator-quality score",
+    "minimum_ttc": "per-run minimum finite projected longitudinal TTC while within the 2.5 m lateral conflict corridor; report finite-value count and distributions",
+    "minimum_inter_vehicle_distance": "per-run minimum measured Euclidean distance between ego and NPC vehicle centers",
+    "scenario_redundancy_rate": "valid or completed candidates flagged duplicate against the preceding at most 10 scenarios of the same method under normalized L1 distance <= 0.005, divided by generated result rows",
+    "parameter_space_diversity": "mean pairwise normalized L1 distance over ego speed, NPC speed, initial distance, cut-in time, and simulation duration; categorical metadata excluded",
+    "scenario_validity_rate": "valid completed CARLA scenarios / CARLA-completed simulations; invalid generation attempts are separately divided by all attempts",
+    "unique_scenario_count": "count of unique effective numeric parameter vectors, not model-provided IDs",
+    "carla_simulation_completion_rate": "CARLA-completed simulations / all attempt rows",
+    "valid_completion_rate": "valid completed CARLA simulations / all attempt rows",
+    "average_scenario_generation_time": "mean time spent generating/validating a candidate per attempt, including non-LLM generator execution",
+    "average_simulation_execution_time": "mean measured wall-clock duration for completed CARLA simulations",
+    "total_experiment_runtime": "elapsed wall-clock time accumulated for each method over all resume invocations",
+    "llm_retry_rate": "attempts with one or more internal LLM retries / attempts; also report total retries",
+    "invalid_scenario_rate": "invalid generation outcomes plus completed-but-invalid scenario rows, deduplicated by attempt iteration / all attempt rows"
+  },
+  "statistical_plan": {
+    "independent_unit": "master seed",
+    "within_seed_handling": "Aggregate scenario-level observations to a seed-level method mean/rate before inference; do not treat scenarios from the same closed-loop batch as independent replicates.",
+    "descriptive_statistics": ["mean", "median", "sample standard deviation", "seed-bootstrap 95% confidence interval"],
+    "primary_comparison": "paired two-sided Wilcoxon signed-rank test on seed-level metrics, proposed versus each of the five baselines",
+    "effect_size": "paired rank-biserial effect size",
+    "multiple_comparisons": "Holm correction across the five baseline comparisons separately within each metric",
+    "minimum_inferential_sample": "At least three paired independent seeds; otherwise label comparison insufficient and do not report a p-value. Five seeds remain exploratory and provide low power.",
+    "confidence_interval": "Percentile bootstrap of paired seed-level differences; no interval is reported with fewer than two paired seeds."
+  },
+  "reproducibility": {
+    "raw_scenario_and_verification_json": true,
+    "per_tick_carla_samples": true,
+    "attempt_start_and_finish_events": true,
+    "attempt_failure_reasons": true,
+    "per_experiment_config_snapshot": true,
+    "per_method_runtime": true,
+    "ollama_model_outputs_are_saved_as_scenarios": true,
+    "llm_sampling_determinism_guaranteed": false
+  }
+}

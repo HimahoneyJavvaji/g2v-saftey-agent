@@ -1,0 +1,38 @@
+# Metric definitions and formulas — partial checkpoint
+
+These formulas are applied uniformly to the five baselines and G2V-V4.1 wherever the same evidence exists. “Valid completed” means CARLA completed and the shared verifier marked the record valid; maneuver completion is separate. All numeric summaries preserve missing values as unavailable. The five-seed experiment is incomplete, so no final comparison is claimed.
+
+| Metric | Formula / unit | Numerator / denominator | Missing-value and aggregation policy | Direction |
+|---|---|---|---|---|
+| Valid completion | Count of verifier-valid, CARLA-completed runs | Count; target denominator is 3 per method/seed and 15 per method | Failed, rejected, interrupted, or incomplete execution is not a completion. Pooled counts and target progress are reported separately. | Higher |
+| Completion yield | Valid completed runs / started outer attempts × 100% | Valid completions / all recorded attempts | Unmatched started G2V 9503 attempt is retained as interrupted. | Higher |
+| Target progress | Valid completed / 3 planned × 100% | Valid completions / fixed target | Unrun cells show 0/3 progress, not an observed zero-risk result. | Higher |
+| Collision rate | Collision-flagged valid completed runs / valid completed runs × 100% | Collision runs / valid completions | Counts accompany percentages; true 0% and 100% are retained. | Lower for safety; discovery is method purpose-dependent |
+| Critical discovery | Collision OR finite minimum TTC < 1.0 s | Critical runs / valid completed runs | Null TTC is not imputed. Collision remains sufficient evidence of a critical discovery. | Higher for scenario discovery, not operational safety |
+| Minimum TTC | Minimum finite per-run `min_ttc_s`, seconds | Finite observations only | Missing/non-closing/outside-corridor TTC stays null; mean/median use finite per-run minima only. Counts of finite and unavailable TTC are provided. | Lower indicates more critical discovered scenarios; interpret as discovery |
+| TTC below 1 s / 2 s | Count of finite per-run minimum TTC values below threshold | Count / finite TTC observations | The denominator is finite TTC observations, not all runs; values are strict `<` comparisons. | Higher for discovery |
+| Minimum center distance | Minimum per-run Euclidean vehicle-center distance, metres | Finite per-run distances | Missing values remain null. | Lower for discovery |
+| Center-distance violation | Per-run minimum distance < 8.0 m | Violations / finite minimum-distance observations | Strict threshold; finite count is reported. | Higher for discovery |
+| Cut-in TTC | Minimum finite per-run `min_cut_in_ttc_s`, seconds | Finite cut-in TTC observations | Null values remain null. Incomplete maneuvers are counted separately and are never labeled safe completed maneuvers. | Lower for discovery |
+| Closing speed | Mean of per-run `max_closing_speed_mps`, m/s | Finite per-run values | Missing values excluded, not imputed. | Context-dependent |
+| Reaction-distance estimate | Ego speed at minimum TTC / 3.6 × minimum TTC, metres | Finite derived per-run estimates | This is a derived estimate, not directly measured reaction distance. Missing TTC/speed yields null. | Context-dependent |
+| Bounding-box projection gap | Per-run minimum separating-axis projection gap in XY, metres | Finite per-run projection-gap values | This is a bounding-box projection-gap measure, **not Euclidean physical clearance**. Null remains null. | Lower indicates closer projected boxes |
+| Combined safety violation | Collision OR finite minimum TTC < 1.0 s OR minimum center distance < 8.0 m | Known violations / runs with collision, TTC status, and distance evidence adequate to evaluate the rule | Missing measurements are not imputed. Un-evaluable count is separate. These are derived frozen-threshold outcomes, not an independent ground-truth label. | Lower for safety |
+| Safety pass/fail | No known combined violation vs. known violation, among evaluable valid completions | Derived pass/fail counts / evaluable runs | Does not equate maneuver completion with safety. Un-evaluable outcomes are not forced into pass. | Higher pass, lower fail |
+| Feasibility rejection | Rejected candidate with predicted `gap_at_cut_in_m <= 2.0 m` | Rejected candidate count / model responses where traced | Available directly for G2V traces; N/A for baselines where candidate-level rejection traces do not support equivalent counts. | Lower for generation reliability, constraint unchanged |
+| Generation failure | Attempt status explicitly `generation_failed` | Failures / started attempts | Candidate rejections are separate from an outer generation failure. | Lower |
+| Rejected response / retry | Model response explicitly rejected; retry is a request with retry index > 0 | Counts, reported separately | Retries are not rejected responses; no inferred retries. | Lower |
+| Simulator failure / interruption | Recorded simulator failure or started attempt lacking a terminal result, corroborated by runtime evidence | Counts / started attempts | Seed 9503 is an unresolved interrupted CARLA execution, not a valid simulation. | Lower |
+| Scenario uniqueness | Number of distinct completed scenario IDs | Unique IDs / completed valid scenarios | Duplicate count and redundancy are calculated within seed/method among valid completions. | Higher uniqueness |
+| Redundancy | (Valid completed scenarios − unique IDs) / valid completed scenarios × 100% | Duplicate completed scenarios / valid completed scenarios | Rejected proposals are not treated as executed scenarios. | Lower |
+| Parameter-space diversity | Mean pairwise normalized L1 distance over ego speed, NPC speed, initial distance and cut-in time | Mean of pairwise average absolute parameter differences divided by each frozen range | Same four ranges for all methods; fixed simulation duration is excluded. Requires at least two samples. | Higher |
+| Marginal parameter coverage | Mean over four parameters of (observed max − observed min) / frozen range × 100% | Observed span / configured span | Measured only among valid completed scenarios per seed/method; not joint-volume or probability-mass coverage. | Higher |
+| Generation time | Mean recorded generation duration, seconds | Recorded generation times / attempts with timing data | G2V per-request/attempt duration is not present in the preserved trace schema and is N/A; not estimated from wall-clock logs. | Lower |
+| Simulation time | Mean recorded CARLA wall-clock execution duration, seconds | CARLA-completed runs with timing | Only recorded durations; interrupted run has no fabricated duration. | Lower |
+| Precision / recall / F1 / accuracy | Not calculated | No shared independently labeled ground truth and prediction task exists across all six methods | `risk_level` derives from the same verifier outcomes and is not independent ground truth. | N/A |
+
+## Seed-level and statistical summaries
+
+Each seed is an independent unit. Per-seed metrics are in `SAFETY_METRICS.csv`, `DIVERSITY_METRICS.csv`, and `SEED_LEVEL_RESULTS.csv`. Pooled rates use actual scenario counts; equal-weight seed-level descriptive summaries are in `SEED_DESCRIPTIVE_SUMMARY.csv`.
+
+The frozen protocol planned paired two-sided Wilcoxon signed-rank tests and Holm correction across the five baseline comparisons per metric. Only seeds 9501 and 9502 are paired across all methods; exact two-seed Wilcoxon values in `STATISTICAL_COMPARISON.csv` are exploratory and severely underpowered. Confidence intervals are marked N/A because the five-seed protocol did not complete. No superiority claim is supported.

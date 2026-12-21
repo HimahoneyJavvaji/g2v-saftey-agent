@@ -1,0 +1,194 @@
+{
+  "status": "generation_failed",
+  "stage": "generation",
+  "candidate_generation": [
+    {
+      "candidate_index": 0,
+      "status": "rejected_joint_kinematic_feasibility",
+      "scenario": {
+        "scenario_id": "c8735465-4d49-4e87-839e-b6cf18bb3e99",
+        "scenario_type": "cut_in",
+        "ego_speed_kmh": 50.25736173357508,
+        "npc_speed_kmh": 25.15348408765547,
+        "initial_distance_m": 7.135725534568251,
+        "ego_lane": 1,
+        "npc_lane": 2,
+        "cut_in_time_s": 5.057398460852212,
+        "traffic_density": "low",
+        "weather": "clear",
+        "simulation_duration_s": 15.0
+      },
+      "generator_metadata": {
+        "adapter": "chatscene_inspired_knowledge_enabled",
+        "faithfulness": "inspired_adaptation",
+        "knowledge_rules": [
+          {
+            "id": "closing-speed",
+            "condition": "ego_speed_kmh > npc_speed_kmh",
+            "guidance": "prefer a closing ego/NPC speed pair"
+          },
+          {
+            "id": "conflict-window",
+            "condition": "2 <= cut_in_time_s <= 8",
+            "guidance": "keep the lane-change event inside the simulation window"
+          },
+          {
+            "id": "safe-spawn-gap",
+            "condition": "5 <= initial_distance_m <= 40",
+            "guidance": "maintain a valid longitudinal spawn separation"
+          }
+        ],
+        "selected_knowledge": [
+          "closing-speed",
+          "conflict-window",
+          "safe-spawn-gap"
+        ]
+      },
+      "method": "chatscene",
+      "attempt_index": 0,
+      "candidate_proposal_index": 0,
+      "candidate_proposal_budget": 3,
+      "scenario_parameters": {
+        "ego_speed_kmh": 50.25736173357508,
+        "npc_speed_kmh": 25.15348408765547,
+        "initial_distance_m": 7.135725534568251,
+        "cut_in_time_s": 5.057398460852212
+      },
+      "predicted_gap_at_cut_in_m": -28.131027845402883,
+      "minimum_required_gap_m": 2.0,
+      "kinematic_feasible": false,
+      "rejection_reason": "Predicted cut-in gap -28.131028 m must be greater than 2.0 m"
+    },
+    {
+      "candidate_index": 1,
+      "status": "rejected_joint_kinematic_feasibility",
+      "scenario": {
+        "scenario_id": "baec4621-4955-4b11-a30f-4617178aa574",
+        "scenario_type": "cut_in",
+        "ego_speed_kmh": 47.743328661259206,
+        "npc_speed_kmh": 27.72546685596823,
+        "initial_distance_m": 6.098745793414967,
+        "ego_lane": 1,
+        "npc_lane": 2,
+        "cut_in_time_s": 6.0728403712409555,
+        "traffic_density": "low",
+        "weather": "clear",
+        "simulation_duration_s": 15.0
+      },
+      "generator_metadata": {
+        "adapter": "chatscene_inspired_knowledge_enabled",
+        "faithfulness": "inspired_adaptation",
+        "knowledge_rules": [
+          {
+            "id": "closing-speed",
+            "condition": "ego_speed_kmh > npc_speed_kmh",
+            "guidance": "prefer a closing ego/NPC speed pair"
+          },
+          {
+            "id": "conflict-window",
+            "condition": "2 <= cut_in_time_s <= 8",
+            "guidance": "keep the lane-change event inside the simulation window"
+          },
+          {
+            "id": "safe-spawn-gap",
+            "condition": "5 <= initial_distance_m <= 40",
+            "guidance": "maintain a valid longitudinal spawn separation"
+          }
+        ],
+        "selected_knowledge": [
+          "closing-speed",
+          "conflict-window",
+          "safe-spawn-gap"
+        ]
+      },
+      "method": "chatscene",
+      "attempt_index": 0,
+      "candidate_proposal_index": 1,
+      "candidate_proposal_budget": 3,
+      "scenario_parameters": {
+        "ego_speed_kmh": 47.743328661259206,
+        "npc_speed_kmh": 27.72546685596823,
+        "initial_distance_m": 6.098745793414967,
+        "cut_in_time_s": 6.0728403712409555
+      },
+      "predicted_gap_at_cut_in_m": -27.669387350222085,
+      "minimum_required_gap_m": 2.0,
+      "kinematic_feasible": false,
+      "rejection_reason": "Predicted cut-in gap -27.669387 m must be greater than 2.0 m"
+    },
+    {
+      "candidate_index": 2,
+      "status": "rejected_joint_kinematic_feasibility",
+      "scenario": {
+        "scenario_id": "a9f0a86b-615c-45a5-822d-d0476b11932b",
+        "scenario_type": "cut_in",
+        "ego_speed_kmh": 28.510012807428957,
+        "npc_speed_kmh": 19.14547235337438,
+        "initial_distance_m": 9.43911595103673,
+        "ego_lane": 1,
+        "npc_lane": 2,
+        "cut_in_time_s": 4.729194209899145,
+        "traffic_density": "low",
+        "weather": "clear",
+        "simulation_duration_s": 15.0
+      },
+      "generator_metadata": {
+        "adapter": "chatscene_inspired_knowledge_enabled",
+        "faithfulness": "inspired_adaptation",
+        "knowledge_rules": [
+          {
+            "id": "closing-speed",
+            "condition": "ego_speed_kmh > npc_speed_kmh",
+            "guidance": "prefer a closing ego/NPC speed pair"
+          },
+          {
+            "id": "conflict-window",
+            "condition": "2 <= cut_in_time_s <= 8",
+            "guidance": "keep the lane-change event inside the simulation window"
+          },
+          {
+            "id": "safe-spawn-gap",
+            "condition": "5 <= initial_distance_m <= 40",
+            "guidance": "maintain a valid longitudinal spawn separation"
+          }
+        ],
+        "selected_knowledge": [
+          "closing-speed",
+          "conflict-window",
+          "safe-spawn-gap"
+        ]
+      },
+      "method": "chatscene",
+      "attempt_index": 0,
+      "candidate_proposal_index": 2,
+      "candidate_proposal_budget": 3,
+      "scenario_parameters": {
+        "ego_speed_kmh": 28.510012807428957,
+        "npc_speed_kmh": 19.14547235337438,
+        "initial_distance_m": 9.43911595103673,
+        "cut_in_time_s": 4.729194209899145
+      },
+      "predicted_gap_at_cut_in_m": -2.862753630541384,
+      "minimum_required_gap_m": 2.0,
+      "kinematic_feasible": false,
+      "rejection_reason": "Predicted cut-in gap -2.862754 m must be greater than 2.0 m"
+    }
+  ],
+  "selected_scenario": null,
+  "feedback_used": null,
+  "generator_metadata": {},
+  "generation_policy": {
+    "candidate_proposal_budget_per_attempt": 3,
+    "candidate_proposals_used": 3,
+    "max_carla_simulations_per_attempt": 1,
+    "kinematic_constraint": "predicted_gap_at_cut_in_m > 2.0"
+  },
+  "failure": {
+    "stage": "generation",
+    "category": "joint_kinematic_feasibility_failure",
+    "reason": "No ChatScene-inspired proposal passed joint kinematic feasibility",
+    "exception_type": "CandidateGenerationError",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\User\\Downloads\\av_safety_agent_expanded_comparison\\av_safety_agent\\src\\experiments\\runner.py\", line 1443, in run\n    category=\"joint_kinematic_feasibility_failure\",\nsrc.scenario.llm_generator.CandidateGenerationError: No ChatScene-inspired proposal passed joint kinematic feasibility\n",
+    "details": null
+  }
+}

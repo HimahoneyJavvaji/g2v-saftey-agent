@@ -1,0 +1,91 @@
+{
+  "protocol_id": "six_method_town10hd_review",
+  "status": "prepared_for_user_review_not_started",
+  "methods": [
+    "random",
+    "search_only",
+    "llm_only",
+    "scenic_dsl",
+    "chatscene",
+    "proposed"
+  ],
+  "environment": {
+    "python": "3.7.9",
+    "carla_client_version": "0.9.15",
+    "carla_server_version": "0.9.15",
+    "map": "Carla/Maps/Town10HD_Opt",
+    "spawn_points": 155,
+    "ollama_model": "llama3.1:8b"
+  },
+  "scenario": {
+    "family": "cut_in",
+    "bounds": {
+      "ego_speed_kmh": [
+        20,
+        60
+      ],
+      "npc_speed_kmh": [
+        15,
+        60
+      ],
+      "initial_distance_m": [
+        5,
+        40
+      ],
+      "cut_in_time_s": [
+        2,
+        8
+      ],
+      "simulation_duration_s": [
+        15,
+        15
+      ]
+    },
+    "ego_lane": 1,
+    "npc_lane": 2,
+    "weather": [
+      "clear"
+    ],
+    "traffic_density": [
+      "low"
+    ]
+  },
+  "safety_thresholds": {
+    "critical_ttc_threshold_s": 1.0,
+    "near_critical_ttc_threshold_s": 2.0,
+    "small_distance_threshold_m": 8.0,
+    "ttc_lateral_corridor_m": 2.5,
+    "similarity_threshold": 0.995,
+    "high_closing_speed_threshold_mps": 5.0
+  },
+  "seeds": [
+    4101,
+    4102,
+    4103,
+    4104,
+    4105
+  ],
+  "budget": {
+    "target_valid_completed_per_method_per_seed": 10,
+    "max_attempts_per_method_per_seed": 12,
+    "target_total_valid_completed": 300
+  },
+  "output": {
+    "root": "results/raw",
+    "experiment_id_template": "six_method_town10hd_seed_{seed}",
+    "experiment_ids": [
+      "six_method_town10hd_seed_4101",
+      "six_method_town10hd_seed_4102",
+      "six_method_town10hd_seed_4103",
+      "six_method_town10hd_seed_4104",
+      "six_method_town10hd_seed_4105"
+    ],
+    "separate_from_historical_experiment_ids": true
+  },
+  "config_file": "full_experiment_config_review.yaml",
+  "analysis_protocol_file": "six_method_protocol_review.json",
+  "smoke_validation_source": "six_method_smoke_20261123T064443Z",
+  "launch_command_example": "python scripts\\run_experiment.py --method all --runs 12 --target-completed 10 --seed 4101 --experiment-id six_method_town10hd_seed_4101 --config \"C:\\Users\\User\\Downloads\\av_safety_agent_expanded_comparison\\av_safety_agent\\results\\validation\\carla_smoke_20261123T064443Z\\full_experiment_config_review.yaml\"",
+  "execution_started": false,
+  "config_yaml_sha256": "a7d727da3a741c0578886c7d9c10323ed21503daa9f01ca9876c574ff3168010"
+}

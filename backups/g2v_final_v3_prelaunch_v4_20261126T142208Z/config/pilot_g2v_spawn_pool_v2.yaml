@@ -1,0 +1,85 @@
+carla:
+  host: 127.0.0.1
+  port: 2000
+  timeout_seconds: 60
+  town: Town10HD_Opt
+  fixed_delta_seconds: 0.05
+  ego_blueprint: vehicle.tesla.model3
+  npc_blueprint: vehicle.audi.tt
+  traffic_manager_port: 8000
+ollama:
+  host: http://127.0.0.1:11434
+  model: llama3.1:8b
+  timeout_seconds: 120
+  max_retries: 2
+  generation_deadline_seconds_by_method:
+    llm_only: 360
+    scenic_dsl: 360
+scenario:
+  bounds:
+    ego_speed_kmh: [20, 60]
+    npc_speed_kmh: [15, 60]
+    initial_distance_m: [5, 40]
+    cut_in_time_s: [2, 8]
+    simulation_duration_s: [15, 15]
+  ego_lane: 1
+  npc_lane: 2
+  traffic_density: [low]
+  weather: [clear]
+safety:
+  critical_ttc_threshold_s: 1.0
+  near_critical_ttc_threshold_s: 2.0
+  small_distance_threshold_m: 8.0
+  ttc_lateral_corridor_m: 2.5
+  similarity_threshold: 0.995
+  high_closing_speed_threshold_mps: 5.0
+mutation:
+  step_sizes:
+    CRITICAL: 0.05
+    NEAR_CRITICAL: 0.03
+    NON_CRITICAL: 0.10
+    INVALID: 0.05
+experiment:
+  methods:
+    - random
+    - search_only
+    - llm_only
+    - scenic_dsl
+    - chatscene
+    - proposed
+  default_runs: 5
+  max_attempts_per_method_seed: 5
+  target_completed: 3
+  random_seed: 9111
+  logging_level: INFO
+  recent_history_size: 10
+seed_roles:
+  development:
+    range: [8001, 8010]
+  pilot:
+    range: [9111, 9117]
+  holdout:
+    range: [4201, 4230]
+  final_v3:
+    range: [4301, 4330]
+holdout_protection:
+  freeze_before_holdout: true
+  prohibit_development_or_pilot_seeds: true
+  prohibit_result_driven_threshold_changes: true
+search_only:
+  step_fraction: 0.10
+improved_proposed:
+  candidate_generation_limit: 3
+  per_attempt_generation_timeout_s: 60
+  fallback_exploration_step_fraction: 0.10
+  novelty:
+    near_duplicate_distance: 0.005
+    exact_duplicate_enabled: true
+  selection_weights:
+    novelty: 0.45
+    underrepresented: 0.25
+    guidance: 0.20
+    safety_relevance: 0.10
+    validity: 0.05
+spawn_pair_pool:
+  waypoint_spacing_m: 2.0

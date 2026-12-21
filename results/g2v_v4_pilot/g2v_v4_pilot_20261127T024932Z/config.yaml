@@ -1,0 +1,61 @@
+carla:
+  host: 127.0.0.1
+  port: 2000
+  timeout_seconds: 60
+  town: Town10HD_Opt
+  fixed_delta_seconds: 0.05
+  ego_blueprint: vehicle.tesla.model3
+  npc_blueprint: vehicle.audi.tt
+  traffic_manager_port: 8000
+ollama:
+  host: http://127.0.0.1:11434
+  model: llama3.1:8b
+  timeout_seconds: 120
+scenario:
+  bounds:
+    ego_speed_kmh: [20, 60]
+    npc_speed_kmh: [15, 60]
+    initial_distance_m: [5, 40]
+    cut_in_time_s: [2, 8]
+    simulation_duration_s: [15, 15]
+  ego_lane: 1
+  npc_lane: 2
+  traffic_density: [low]
+  weather: [clear]
+safety:
+  critical_ttc_threshold_s: 1.0
+  near_critical_ttc_threshold_s: 2.0
+  small_distance_threshold_m: 8.0
+  ttc_lateral_corridor_m: 2.5
+  similarity_threshold: 0.995
+  high_closing_speed_threshold_mps: 5.0
+spawn_pair_pool:
+  waypoint_spacing_m: 2.0
+g2v_v4:
+  candidate_limit: 3
+  retries_per_candidate: 1
+  generation_deadline_seconds: 360
+  near_duplicate_distance: 0.005
+  critical_neighbors: 5
+  region_bins: 4
+  minimum_guided_step_fraction: 0.03
+  fallback_adaptation_limit: 3
+  selection_weights:
+    critical_scenario_potential: 0.35
+    batch_diversity: 0.10
+    region_coverage: 0.10
+    novelty: 0.20
+    feedback_alignment: 0.15
+    generation_reliability: 0.10
+  adaptation_step_fraction_by_outcome:
+    too_safe: 0.05
+    near_critical: 0.03
+    critical_ttc: 0.03
+    collision: 0.05
+  pilot:
+    seeds: [9401, 9402, 9403]
+    attempts_per_seed: 3
+  seed_protection:
+    forbidden_ranges:
+      - [4301, 4330]
+      - [9101, 9103]

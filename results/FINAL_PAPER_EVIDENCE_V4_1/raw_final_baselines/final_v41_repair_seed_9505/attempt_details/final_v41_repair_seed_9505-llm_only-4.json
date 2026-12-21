@@ -1,0 +1,123 @@
+{
+  "experiment_id": "final_v41_repair_seed_9505",
+  "run_id": "final_v41_repair_seed_9505-llm_only-4",
+  "method": "llm_only",
+  "iteration": 4,
+  "run_seed": 1087537386,
+  "master_seed": 9505,
+  "updated_at": "2026-11-27T05:59:53.992959+00:00",
+  "status": "generation_failed",
+  "stage": "generation",
+  "candidate_generation": [
+    {
+      "candidate_index": 0,
+      "status": "rejected_joint_kinematic_feasibility",
+      "scenario": {
+        "scenario_id": "2ec76fc0-74f1-434e-a6f7-b9bd9f4b4f0e",
+        "scenario_type": "cut_in",
+        "ego_speed_kmh": 45.0,
+        "npc_speed_kmh": 30.0,
+        "initial_distance_m": 15.0,
+        "ego_lane": 1,
+        "npc_lane": 2,
+        "cut_in_time_s": 5.0,
+        "traffic_density": "low",
+        "weather": "clear",
+        "simulation_duration_s": 15.0
+      },
+      "method": "llm_only",
+      "attempt_index": 4,
+      "candidate_proposal_index": 0,
+      "candidate_proposal_budget": 3,
+      "scenario_parameters": {
+        "ego_speed_kmh": 45.0,
+        "npc_speed_kmh": 30.0,
+        "initial_distance_m": 15.0,
+        "cut_in_time_s": 5.0
+      },
+      "predicted_gap_at_cut_in_m": -5.833333333333336,
+      "minimum_required_gap_m": 2.0,
+      "kinematic_feasible": false,
+      "rejection_reason": "Predicted cut-in gap -5.833333 m must be greater than 2.0 m"
+    },
+    {
+      "candidate_index": 1,
+      "status": "rejected_joint_kinematic_feasibility",
+      "scenario": {
+        "scenario_id": "aeb8cb1e-57dc-4e3b-9073-2897dd1295c6",
+        "scenario_type": "cut_in",
+        "ego_speed_kmh": 45.0,
+        "npc_speed_kmh": 30.0,
+        "initial_distance_m": 10.0,
+        "ego_lane": 1,
+        "npc_lane": 2,
+        "cut_in_time_s": 4.0,
+        "traffic_density": "low",
+        "weather": "clear",
+        "simulation_duration_s": 15.0
+      },
+      "method": "llm_only",
+      "attempt_index": 4,
+      "candidate_proposal_index": 1,
+      "candidate_proposal_budget": 3,
+      "scenario_parameters": {
+        "ego_speed_kmh": 45.0,
+        "npc_speed_kmh": 30.0,
+        "initial_distance_m": 10.0,
+        "cut_in_time_s": 4.0
+      },
+      "predicted_gap_at_cut_in_m": -6.666666666666668,
+      "minimum_required_gap_m": 2.0,
+      "kinematic_feasible": false,
+      "rejection_reason": "Predicted cut-in gap -6.666667 m must be greater than 2.0 m"
+    },
+    {
+      "candidate_index": 2,
+      "status": "rejected_joint_kinematic_feasibility",
+      "scenario": {
+        "scenario_id": "75181d7d-4594-4c07-b51f-a48e11b27456",
+        "scenario_type": "cut_in",
+        "ego_speed_kmh": 55.0,
+        "npc_speed_kmh": 25.0,
+        "initial_distance_m": 15.0,
+        "ego_lane": 1,
+        "npc_lane": 2,
+        "cut_in_time_s": 5.0,
+        "traffic_density": "low",
+        "weather": "clear",
+        "simulation_duration_s": 15.0
+      },
+      "method": "llm_only",
+      "attempt_index": 4,
+      "candidate_proposal_index": 2,
+      "candidate_proposal_budget": 3,
+      "scenario_parameters": {
+        "ego_speed_kmh": 55.0,
+        "npc_speed_kmh": 25.0,
+        "initial_distance_m": 15.0,
+        "cut_in_time_s": 5.0
+      },
+      "predicted_gap_at_cut_in_m": -26.66666666666667,
+      "minimum_required_gap_m": 2.0,
+      "kinematic_feasible": false,
+      "rejection_reason": "Predicted cut-in gap -26.666667 m must be greater than 2.0 m"
+    }
+  ],
+  "selected_scenario": null,
+  "feedback_used": null,
+  "generator_metadata": {},
+  "generation_policy": {
+    "candidate_proposal_budget_per_attempt": 3,
+    "candidate_proposals_used": 3,
+    "max_carla_simulations_per_attempt": 1,
+    "kinematic_constraint": "predicted_gap_at_cut_in_m > 2.0"
+  },
+  "failure": {
+    "stage": "generation",
+    "category": "joint_kinematic_feasibility_failure",
+    "reason": "No independent LLM proposal passed joint kinematic feasibility",
+    "exception_type": "CandidateGenerationError",
+    "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\User\\Downloads\\av_safety_agent_expanded_comparison\\av_safety_agent\\src\\experiments\\runner.py\", line 1271, in run\n    category=\"joint_kinematic_feasibility_failure\",\nsrc.scenario.llm_generator.CandidateGenerationError: No independent LLM proposal passed joint kinematic feasibility\n",
+    "details": null
+  }
+}

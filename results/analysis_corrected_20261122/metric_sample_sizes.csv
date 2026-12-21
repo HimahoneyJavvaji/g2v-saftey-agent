@@ -1,0 +1,121 @@
+method,metric,observations_n,denominator_n,unit_of_analysis,availability,notes
+random,critical_scenario_discovery_rate,50,50,valid completed runs,available,Numerator is collision OR finite projected minimum TTC < 1.0 s.
+random,collision_rate,50,50,valid completed runs,available,One collision outcome per unique run_id.
+random,safety_violation_rate,50,50,valid completed runs,available,Collision OR TTC < 1.0 s OR minimum centre distance < 8.0 m.
+random,near_critical_rate,50,50,valid completed runs,available,Verifier-labeled run outcome.
+random,projected_minimum_TTC_run_measurements,4,50,valid completed runs,partial,Finite per-run minima only; collisions without a confirmed callback timestamp are unavailable.
+random,projected_minimum_TTC_seed_aggregates,3,5,master-seed aggregates,partial,Independent-seed statistical sample size; paired test N is reported separately.
+random,cut_in_TTC_run_measurements,0,50,valid completed runs,no finite measurements,All values are unavailable in these historical artifacts; not treated as zero.
+random,cut_in_TTC_seed_aggregates,0,5,master-seed aggregates,no finite aggregates,No inferential sample is available.
+random,minimum_centre_distance_run_measurements,47,50,valid completed runs,partial,Collision-run values without confirmed timestamps are excluded.
+random,minimum_bounding_box_clearance_run_measurements,0,50,valid completed runs,no finite measurements,"Clearance measurements are absent from historical run artifacts; unavailable, not zero."
+random,scenario_redundancy,50,50,result rows,available,Duplicate-flag rate over generated result rows.
+random,parameter_space_diversity,5,5,master-seed aggregates,available,Each seed aggregate uses 10 valid runs; 45 pairwise distances per seed (225 total per method).
+random,marginal_parameter_space_coverage,5,5,master-seed aggregates,available,"Each seed aggregate uses 10 valid runs; marginal range coverage, not joint-volume coverage."
+random,scenario_validity_rate,50,50,CARLA-completed runs,available,Valid completed / completed runs.
+random,CARLA_simulation_completion_rate,50,50,attempts,available,Completed result runs / all persisted attempt rows.
+random,valid_simulation_completion_rate,50,50,attempts,available,Valid completed runs / all persisted attempt rows.
+random,scenario_generation_time,50,50,attempts,available,Only attempts with a numeric recorded generation duration are averaged.
+random,simulation_runtime,50,50,completed result rows,available,Numeric wall-clock runtime observations.
+random,LLM_retry_rate,50,50,attempts,available,Attempts are denominator; retry count is recorded per attempt.
+random,fallback_use_rate,50,50,attempts,available,Attempts are denominator; applicable to FGBM.
+random,ego_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+random,NPC_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+random,collision_callback_count,0,50,run artifacts,unavailable,No callback-list data are present in the 250 historical run artifacts; blank total is not zero callbacks.
+random,collision_episode_count,,,not applicable,not calculated,No defensible callback-to-episode grouping rule is defined.
+search_only,critical_scenario_discovery_rate,50,50,valid completed runs,available,Numerator is collision OR finite projected minimum TTC < 1.0 s.
+search_only,collision_rate,50,50,valid completed runs,available,One collision outcome per unique run_id.
+search_only,safety_violation_rate,50,50,valid completed runs,available,Collision OR TTC < 1.0 s OR minimum centre distance < 8.0 m.
+search_only,near_critical_rate,50,50,valid completed runs,available,Verifier-labeled run outcome.
+search_only,projected_minimum_TTC_run_measurements,0,50,valid completed runs,no finite measurements,Finite per-run minima only; collisions without a confirmed callback timestamp are unavailable.
+search_only,projected_minimum_TTC_seed_aggregates,0,5,master-seed aggregates,no finite aggregates,Independent-seed statistical sample size; paired test N is reported separately.
+search_only,cut_in_TTC_run_measurements,0,50,valid completed runs,no finite measurements,All values are unavailable in these historical artifacts; not treated as zero.
+search_only,cut_in_TTC_seed_aggregates,0,5,master-seed aggregates,no finite aggregates,No inferential sample is available.
+search_only,minimum_centre_distance_run_measurements,50,50,valid completed runs,available,Collision-run values without confirmed timestamps are excluded.
+search_only,minimum_bounding_box_clearance_run_measurements,0,50,valid completed runs,no finite measurements,"Clearance measurements are absent from historical run artifacts; unavailable, not zero."
+search_only,scenario_redundancy,50,50,result rows,available,Duplicate-flag rate over generated result rows.
+search_only,parameter_space_diversity,5,5,master-seed aggregates,available,Each seed aggregate uses 10 valid runs; 45 pairwise distances per seed (225 total per method).
+search_only,marginal_parameter_space_coverage,5,5,master-seed aggregates,available,"Each seed aggregate uses 10 valid runs; marginal range coverage, not joint-volume coverage."
+search_only,scenario_validity_rate,50,50,CARLA-completed runs,available,Valid completed / completed runs.
+search_only,CARLA_simulation_completion_rate,50,50,attempts,available,Completed result runs / all persisted attempt rows.
+search_only,valid_simulation_completion_rate,50,50,attempts,available,Valid completed runs / all persisted attempt rows.
+search_only,scenario_generation_time,50,50,attempts,available,Only attempts with a numeric recorded generation duration are averaged.
+search_only,simulation_runtime,50,50,completed result rows,available,Numeric wall-clock runtime observations.
+search_only,LLM_retry_rate,50,50,attempts,available,Attempts are denominator; retry count is recorded per attempt.
+search_only,fallback_use_rate,50,50,attempts,available,Attempts are denominator; applicable to FGBM.
+search_only,ego_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+search_only,NPC_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+search_only,collision_callback_count,0,50,run artifacts,unavailable,No callback-list data are present in the 250 historical run artifacts; blank total is not zero callbacks.
+search_only,collision_episode_count,,,not applicable,not calculated,No defensible callback-to-episode grouping rule is defined.
+llm_only,critical_scenario_discovery_rate,50,50,valid completed runs,available,Numerator is collision OR finite projected minimum TTC < 1.0 s.
+llm_only,collision_rate,50,50,valid completed runs,available,One collision outcome per unique run_id.
+llm_only,safety_violation_rate,50,50,valid completed runs,available,Collision OR TTC < 1.0 s OR minimum centre distance < 8.0 m.
+llm_only,near_critical_rate,50,50,valid completed runs,available,Verifier-labeled run outcome.
+llm_only,projected_minimum_TTC_run_measurements,0,50,valid completed runs,no finite measurements,Finite per-run minima only; collisions without a confirmed callback timestamp are unavailable.
+llm_only,projected_minimum_TTC_seed_aggregates,0,5,master-seed aggregates,no finite aggregates,Independent-seed statistical sample size; paired test N is reported separately.
+llm_only,cut_in_TTC_run_measurements,0,50,valid completed runs,no finite measurements,All values are unavailable in these historical artifacts; not treated as zero.
+llm_only,cut_in_TTC_seed_aggregates,0,5,master-seed aggregates,no finite aggregates,No inferential sample is available.
+llm_only,minimum_centre_distance_run_measurements,50,50,valid completed runs,available,Collision-run values without confirmed timestamps are excluded.
+llm_only,minimum_bounding_box_clearance_run_measurements,0,50,valid completed runs,no finite measurements,"Clearance measurements are absent from historical run artifacts; unavailable, not zero."
+llm_only,scenario_redundancy,50,50,result rows,available,Duplicate-flag rate over generated result rows.
+llm_only,parameter_space_diversity,5,5,master-seed aggregates,available,Each seed aggregate uses 10 valid runs; 45 pairwise distances per seed (225 total per method).
+llm_only,marginal_parameter_space_coverage,5,5,master-seed aggregates,available,"Each seed aggregate uses 10 valid runs; marginal range coverage, not joint-volume coverage."
+llm_only,scenario_validity_rate,50,50,CARLA-completed runs,available,Valid completed / completed runs.
+llm_only,CARLA_simulation_completion_rate,50,51,attempts,available,Completed result runs / all persisted attempt rows.
+llm_only,valid_simulation_completion_rate,50,51,attempts,available,Valid completed runs / all persisted attempt rows.
+llm_only,scenario_generation_time,50,51,attempts,partial,Only attempts with a numeric recorded generation duration are averaged.
+llm_only,simulation_runtime,50,50,completed result rows,available,Numeric wall-clock runtime observations.
+llm_only,LLM_retry_rate,51,51,attempts,available,Attempts are denominator; retry count is recorded per attempt.
+llm_only,fallback_use_rate,51,51,attempts,available,Attempts are denominator; applicable to FGBM.
+llm_only,ego_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+llm_only,NPC_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+llm_only,collision_callback_count,0,50,run artifacts,unavailable,No callback-list data are present in the 250 historical run artifacts; blank total is not zero callbacks.
+llm_only,collision_episode_count,,,not applicable,not calculated,No defensible callback-to-episode grouping rule is defined.
+proposed,critical_scenario_discovery_rate,50,50,valid completed runs,available,Numerator is collision OR finite projected minimum TTC < 1.0 s.
+proposed,collision_rate,50,50,valid completed runs,available,One collision outcome per unique run_id.
+proposed,safety_violation_rate,50,50,valid completed runs,available,Collision OR TTC < 1.0 s OR minimum centre distance < 8.0 m.
+proposed,near_critical_rate,50,50,valid completed runs,available,Verifier-labeled run outcome.
+proposed,projected_minimum_TTC_run_measurements,1,50,valid completed runs,partial,Finite per-run minima only; collisions without a confirmed callback timestamp are unavailable.
+proposed,projected_minimum_TTC_seed_aggregates,1,5,master-seed aggregates,partial,Independent-seed statistical sample size; paired test N is reported separately.
+proposed,cut_in_TTC_run_measurements,0,50,valid completed runs,no finite measurements,All values are unavailable in these historical artifacts; not treated as zero.
+proposed,cut_in_TTC_seed_aggregates,0,5,master-seed aggregates,no finite aggregates,No inferential sample is available.
+proposed,minimum_centre_distance_run_measurements,48,50,valid completed runs,partial,Collision-run values without confirmed timestamps are excluded.
+proposed,minimum_bounding_box_clearance_run_measurements,0,50,valid completed runs,no finite measurements,"Clearance measurements are absent from historical run artifacts; unavailable, not zero."
+proposed,scenario_redundancy,50,50,result rows,available,Duplicate-flag rate over generated result rows.
+proposed,parameter_space_diversity,5,5,master-seed aggregates,available,Each seed aggregate uses 10 valid runs; 45 pairwise distances per seed (225 total per method).
+proposed,marginal_parameter_space_coverage,5,5,master-seed aggregates,available,"Each seed aggregate uses 10 valid runs; marginal range coverage, not joint-volume coverage."
+proposed,scenario_validity_rate,50,50,CARLA-completed runs,available,Valid completed / completed runs.
+proposed,CARLA_simulation_completion_rate,50,51,attempts,available,Completed result runs / all persisted attempt rows.
+proposed,valid_simulation_completion_rate,50,51,attempts,available,Valid completed runs / all persisted attempt rows.
+proposed,scenario_generation_time,50,51,attempts,partial,Only attempts with a numeric recorded generation duration are averaged.
+proposed,simulation_runtime,50,50,completed result rows,available,Numeric wall-clock runtime observations.
+proposed,LLM_retry_rate,51,51,attempts,available,Attempts are denominator; retry count is recorded per attempt.
+proposed,fallback_use_rate,51,51,attempts,available,Attempts are denominator; applicable to FGBM.
+proposed,ego_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+proposed,NPC_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+proposed,collision_callback_count,0,50,run artifacts,unavailable,No callback-list data are present in the 250 historical run artifacts; blank total is not zero callbacks.
+proposed,collision_episode_count,,,not applicable,not calculated,No defensible callback-to-episode grouping rule is defined.
+fgbm,critical_scenario_discovery_rate,50,50,valid completed runs,available,Numerator is collision OR finite projected minimum TTC < 1.0 s.
+fgbm,collision_rate,50,50,valid completed runs,available,One collision outcome per unique run_id.
+fgbm,safety_violation_rate,50,50,valid completed runs,available,Collision OR TTC < 1.0 s OR minimum centre distance < 8.0 m.
+fgbm,near_critical_rate,50,50,valid completed runs,available,Verifier-labeled run outcome.
+fgbm,projected_minimum_TTC_run_measurements,0,50,valid completed runs,no finite measurements,Finite per-run minima only; collisions without a confirmed callback timestamp are unavailable.
+fgbm,projected_minimum_TTC_seed_aggregates,0,5,master-seed aggregates,no finite aggregates,Independent-seed statistical sample size; paired test N is reported separately.
+fgbm,cut_in_TTC_run_measurements,0,50,valid completed runs,no finite measurements,All values are unavailable in these historical artifacts; not treated as zero.
+fgbm,cut_in_TTC_seed_aggregates,0,5,master-seed aggregates,no finite aggregates,No inferential sample is available.
+fgbm,minimum_centre_distance_run_measurements,50,50,valid completed runs,available,Collision-run values without confirmed timestamps are excluded.
+fgbm,minimum_bounding_box_clearance_run_measurements,0,50,valid completed runs,no finite measurements,"Clearance measurements are absent from historical run artifacts; unavailable, not zero."
+fgbm,scenario_redundancy,50,50,result rows,available,Duplicate-flag rate over generated result rows.
+fgbm,parameter_space_diversity,5,5,master-seed aggregates,available,Each seed aggregate uses 10 valid runs; 45 pairwise distances per seed (225 total per method).
+fgbm,marginal_parameter_space_coverage,5,5,master-seed aggregates,available,"Each seed aggregate uses 10 valid runs; marginal range coverage, not joint-volume coverage."
+fgbm,scenario_validity_rate,50,50,CARLA-completed runs,available,Valid completed / completed runs.
+fgbm,CARLA_simulation_completion_rate,50,51,attempts,available,Completed result runs / all persisted attempt rows.
+fgbm,valid_simulation_completion_rate,50,51,attempts,available,Valid completed runs / all persisted attempt rows.
+fgbm,scenario_generation_time,50,51,attempts,partial,Only attempts with a numeric recorded generation duration are averaged.
+fgbm,simulation_runtime,50,50,completed result rows,available,Numeric wall-clock runtime observations.
+fgbm,LLM_retry_rate,51,51,attempts,available,Attempts are denominator; retry count is recorded per attempt.
+fgbm,fallback_use_rate,51,51,attempts,available,Attempts are denominator; applicable to FGBM.
+fgbm,ego_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+fgbm,NPC_speed_tracking_error,50,50,completed result rows,available,Uses rows with recorded measured-speed summaries.
+fgbm,collision_callback_count,0,50,run artifacts,unavailable,No callback-list data are present in the 250 historical run artifacts; blank total is not zero callbacks.
+fgbm,collision_episode_count,,,not applicable,not calculated,No defensible callback-to-episode grouping rule is defined.

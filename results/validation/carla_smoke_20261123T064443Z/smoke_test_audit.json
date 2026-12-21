@@ -1,0 +1,332 @@
+{
+  "validation_id": "six_method_smoke_20261123T064443Z",
+  "environment": {
+    "timestamp_utc": "2026-11-23T06:44:44.153997+00:00",
+    "client_version": "0.9.15",
+    "server_version": "0.9.15",
+    "active_map": "Carla/Maps/Town10HD_Opt",
+    "spawn_point_count": 155,
+    "ego_blueprint_available": "vehicle.tesla.model3",
+    "npc_blueprint_available": "vehicle.audi.tt",
+    "master_seed": 4101,
+    "methods": [
+      "random",
+      "search_only",
+      "llm_only",
+      "scenic_dsl",
+      "chatscene",
+      "proposed"
+    ],
+    "scenario_family": "cut_in",
+    "scenario_bounds": {
+      "ego_speed_kmh": [
+        20,
+        60
+      ],
+      "npc_speed_kmh": [
+        15,
+        60
+      ],
+      "initial_distance_m": [
+        5,
+        40
+      ],
+      "cut_in_time_s": [
+        2,
+        8
+      ],
+      "simulation_duration_s": [
+        15,
+        15
+      ]
+    },
+    "simulation_duration_s": [
+      15,
+      15
+    ]
+  },
+  "current_batch": {
+    "attempts": 7,
+    "valid_completed_simulations": 7,
+    "generation_failures": 0,
+    "carla_execution_failures": 0,
+    "unique_scenario_ids": true,
+    "scenario_checks": [
+      {
+        "method": "random",
+        "scenario_valid": true,
+        "in_bounds": true,
+        "sample_count": 300,
+        "duration_s": 15.0
+      },
+      {
+        "method": "search_only",
+        "scenario_valid": true,
+        "in_bounds": true,
+        "sample_count": 300,
+        "duration_s": 15.0
+      },
+      {
+        "method": "llm_only",
+        "scenario_valid": true,
+        "in_bounds": true,
+        "sample_count": 300,
+        "duration_s": 15.0
+      },
+      {
+        "method": "scenic_dsl",
+        "scenario_valid": true,
+        "in_bounds": true,
+        "sample_count": 300,
+        "duration_s": 15.0
+      },
+      {
+        "method": "chatscene",
+        "scenario_valid": true,
+        "in_bounds": true,
+        "sample_count": 300,
+        "duration_s": 15.0
+      },
+      {
+        "method": "proposed",
+        "scenario_valid": true,
+        "in_bounds": true,
+        "sample_count": 300,
+        "duration_s": 15.0
+      },
+      {
+        "method": "proposed",
+        "scenario_valid": true,
+        "in_bounds": true,
+        "sample_count": 300,
+        "duration_s": 15.0
+      }
+    ]
+  },
+  "both_smoke_batches": {
+    "attempts": 14,
+    "valid_completed_simulations": 13,
+    "llm_generation_or_schema_failures": 1,
+    "carla_execution_failures": 0
+  },
+  "llm_prompt_feedback_separation": {
+    "non_proposed_llm_requests_have_no_prior_verification": true,
+    "non_proposed_llm_requests_have_no_previous_scenario": true,
+    "proposed_initial_request_has_no_prior_feedback": true,
+    "proposed_followup_contains_measured_verification": {
+      "valid": true,
+      "simulation_completed": true,
+      "collision": true,
+      "min_ttc_s": null,
+      "min_distance_m": 2.7202891836350496,
+      "max_closing_speed_mps": 4.958040514326436,
+      "estimated_reaction_distance_m": null,
+      "risk_level": "CRITICAL",
+      "primary_issue": "collision",
+      "ttc_status": "no_predicted_conflict",
+      "ttc_reason": "relative_motion_never_enters_both_vehicle_extents",
+      "min_bounding_box_clearance_m": 0.0,
+      "bounding_box_clearance_status": "measured",
+      "cut_in_completed": false,
+      "lane_transition_status": "failed"
+    },
+    "feedback_guidance": {
+      "dimension": "initial_distance_m",
+      "direction": "increase",
+      "step_fraction": 0.05,
+      "reasoning": "CARLA measurements: collision=True; minimum TTC=unavailable s; minimum distance=2.7202891836350496 m; maximum closing speed=4.958040514326436 m/s; estimated reaction distance=unavailable m. CARLA recorded a collision. Increase initial distance to probe the collision boundary without discarding the observed failure."
+    },
+    "guided_parameter_previous_value": 15.0,
+    "guided_parameter_followup_value": 16.75,
+    "followup_adhered_to_guidance": true,
+    "captured_llm_requests": [
+      "request_001.json",
+      "request_002.json",
+      "request_003.json",
+      "request_004.json"
+    ]
+  },
+  "scenic_adapter": {
+    "executed": true,
+    "parser": "constrained_adapter_parser",
+    "round_trip_validated": true,
+    "limitation": "Parses a constrained Scenic-inspired text format produced from LLM JSON; it is not the Scenic compiler or the paper's full Extended Scenic DSL."
+  },
+  "chatscene_adapter": {
+    "executed": true,
+    "knowledge_rule_ids": [
+      "closing-speed",
+      "conflict-window",
+      "safe-spawn-gap"
+    ],
+    "npc_speed_capped_by_ego_speed": true,
+    "limitation": "Uses explicit local cut-in constraints to guide sampling; it does not reproduce ChatScene's retrieval knowledge base, Scenic rendering, or full LLM pipeline."
+  },
+  "reproducibility": {
+    "random_parameters_repeat_for_same_seed": true,
+    "chatscene_parameters_repeat_for_same_seed": true,
+    "llm_determinism": "not guaranteed by Ollama/model sampling; generated scenario IDs are canonicalized uniquely"
+  },
+  "common_result_schema": {
+    "result_csv_columns": [
+      "timestamp",
+      "run_id",
+      "method",
+      "scenario_id",
+      "seed",
+      "master_seed",
+      "scenario_type",
+      "ego_speed_kmh",
+      "npc_speed_kmh",
+      "initial_distance_m",
+      "cut_in_time_s",
+      "traffic_density",
+      "weather",
+      "valid",
+      "simulation_completed",
+      "collision",
+      "collision_callback_count",
+      "collision_timestamp_s",
+      "collision_timestamp_raw_s",
+      "simulation_start_timestamp_s",
+      "min_ttc_s",
+      "min_ttc_timestamp_s",
+      "min_ttc_metric",
+      "min_cut_in_ttc_s",
+      "min_cut_in_ttc_timestamp_s",
+      "min_distance_m",
+      "max_lane_deviation_m",
+      "max_closing_speed_mps",
+      "estimated_reaction_distance_m",
+      "risk_level",
+      "primary_issue",
+      "simulation_duration_s",
+      "wall_clock_time_s",
+      "duplicate_flag",
+      "llm_generation_success",
+      "iteration",
+      "fallback_used",
+      "mean_ego_speed_actual_kmh",
+      "mean_npc_speed_actual_kmh",
+      "generation_time_s",
+      "llm_retry_count",
+      "ttc_status",
+      "ttc_reason",
+      "cut_in_ttc_status",
+      "cut_in_ttc_reason",
+      "min_bounding_box_clearance_m",
+      "bounding_box_clearance_status",
+      "bounding_box_overlap_observed",
+      "predicted_future_overlap_observed",
+      "predicted_overlap_at_t0_observed",
+      "cut_in_completed",
+      "lane_transition_status",
+      "maneuver_status",
+      "maneuver_start_s",
+      "maneuver_failure_reason",
+      "lane_transition_start_s",
+      "lane_transition_reached_s",
+      "target_npc_lane_id",
+      "mean_absolute_ego_speed_error_kmh",
+      "mean_absolute_npc_speed_error_kmh",
+      "generator_metadata"
+    ],
+    "attempt_csv_columns": [
+      "timestamp",
+      "experiment_id",
+      "method",
+      "iteration",
+      "seed",
+      "status",
+      "failure_stage",
+      "error",
+      "run_id",
+      "master_seed",
+      "generation_time_s",
+      "llm_retry_count",
+      "fallback_used",
+      "llm_generation_success"
+    ],
+    "generator_metadata_present": true
+  },
+  "fgbm_absent_from_active_runner_and_analysis": true,
+  "full_experiment_started": false,
+  "all_validation_runs": {
+    "validation_directories": [
+      "results\\validation\\carla_smoke_20261123T063354Z",
+      "results\\validation\\carla_smoke_20261123T064443Z",
+      "results\\validation\\search_only_followup_20261123"
+    ],
+    "per_directory": {
+      "six_method_smoke_20261123T063354Z": {
+        "results": 6,
+        "attempts": 7,
+        "valid_completed": 6,
+        "statuses": [
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "generation_failed"
+        ]
+      },
+      "six_method_smoke_20261123T064443Z": {
+        "results": 7,
+        "attempts": 7,
+        "valid_completed": 7,
+        "statuses": [
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed",
+          "completed"
+        ]
+      },
+      "search_only_followup": {
+        "results": 2,
+        "attempts": 2,
+        "valid_completed": 2,
+        "statuses": [
+          "completed",
+          "completed"
+        ]
+      }
+    },
+    "attempts": 16,
+    "valid_completed_simulations": 15,
+    "generation_or_schema_failures": 1,
+    "invalid_or_incomplete_carla_results": 0,
+    "carla_execution_failures": 0,
+    "unique_scenario_ids": true,
+    "unique_run_ids": true
+  },
+  "search_only_mutation_check": {
+    "simulations": 2,
+    "attempt_statuses": [
+      "completed",
+      "completed"
+    ],
+    "parameter_transition": {
+      "first": {
+        "ego_speed_kmh": 52.40809277463995,
+        "npc_speed_kmh": 49.8234675179919,
+        "initial_distance_m": 9.381656739179018,
+        "cut_in_time_s": 4.016647907508412
+      },
+      "second": {
+        "ego_speed_kmh": 52.40809277463995,
+        "npc_speed_kmh": 49.8234675179919,
+        "initial_distance_m": 11.131656739179018,
+        "cut_in_time_s": 4.016647907508412
+      },
+      "changed_fields": [
+        "initial_distance_m"
+      ]
+    },
+    "uses_llm": false
+  }
+}
